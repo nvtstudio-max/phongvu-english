@@ -1,0 +1,2997 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhongVu English | Học Tiếng Anh Lớp 9 &amp; 9 Game Từ Vựng</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts: Be Vietnam Pro & Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Be Vietnam Pro', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'Be Vietnam Pro', 'sans-serif'],
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* =========================================================
+           CURATED HIGH-LEGIBILITY THEMES & GORGEOUS BACKGROUNDS
+        ========================================================= */
+        :root {
+            --slow-ease: cubic-bezier(0.22, 1, 0.36, 1);
+            --bg-gradient: linear-gradient(135deg, #EEF2FF 0%, #FDF2F8 45%, #ECFDF5 100%);
+            --bg-mesh-1: rgba(99, 102, 241, 0.16);
+            --bg-mesh-2: rgba(244, 114, 182, 0.16);
+            --bg-mesh-3: rgba(16, 185, 129, 0.14);
+            --card-bg: rgba(255, 255, 255, 0.94);
+            --card-soft: #F8FAFC;
+            --card-border: rgba(148, 163, 184, 0.28);
+            --text-main: #0F172A;
+            --text-sub: #475569;
+            --header-bg: rgba(255, 255, 255, 0.86);
+            --accent: #4F46E5;
+            --accent-hover: #4338CA;
+            --accent-soft: #EEF2FF;
+            --input-bg: #FFFFFF;
+        }
+
+        body[data-theme="aurora"] {
+            --bg-gradient: linear-gradient(135deg, #0B1120 0%, #1E1B4B 50%, #0F172A 100%);
+            --bg-mesh-1: rgba(129, 140, 248, 0.22);
+            --bg-mesh-2: rgba(236, 72, 153, 0.18);
+            --bg-mesh-3: rgba(45, 212, 191, 0.16);
+            --card-bg: rgba(30, 41, 59, 0.90);
+            --card-soft: rgba(15, 23, 42, 0.72);
+            --card-border: rgba(148, 163, 184, 0.24);
+            --text-main: #F8FAFC;
+            --text-sub: #CBD5E1;
+            --header-bg: rgba(15, 23, 42, 0.88);
+            --accent: #818CF8;
+            --accent-hover: #6366F1;
+            --accent-soft: rgba(99, 102, 241, 0.22);
+            --input-bg: #0F172A;
+        }
+
+        body[data-theme="forest"] {
+            --bg-gradient: linear-gradient(135deg, #ECFDF5 0%, #E0F2FE 55%, #F0FDF4 100%);
+            --bg-mesh-1: rgba(16, 185, 129, 0.16);
+            --bg-mesh-2: rgba(14, 165, 233, 0.15);
+            --bg-mesh-3: rgba(52, 211, 153, 0.15);
+            --card-bg: rgba(255, 255, 255, 0.95);
+            --card-soft: #F0FDF4;
+            --card-border: rgba(16, 185, 129, 0.22);
+            --text-main: #064E3B;
+            --text-sub: #334155;
+            --header-bg: rgba(255, 255, 255, 0.88);
+            --accent: #059669;
+            --accent-hover: #047857;
+            --accent-soft: #D1FAE5;
+            --input-bg: #FFFFFF;
+        }
+
+        body[data-theme="warm"] {
+            --bg-gradient: linear-gradient(135deg, #FFFBEB 0%, #FFF1F2 50%, #FEF3C7 100%);
+            --bg-mesh-1: rgba(245, 158, 11, 0.16);
+            --bg-mesh-2: rgba(244, 63, 94, 0.13);
+            --bg-mesh-3: rgba(251, 146, 60, 0.15);
+            --card-bg: rgba(255, 255, 255, 0.95);
+            --card-soft: #FFFBF2;
+            --card-border: rgba(217, 119, 6, 0.22);
+            --text-main: #1C1917;
+            --text-sub: #57534E;
+            --header-bg: rgba(255, 251, 235, 0.90);
+            --accent: #D97706;
+            --accent-hover: #B45309;
+            --accent-soft: #FEF3C7;
+            --input-bg: #FFFFFF;
+        }
+
+        body {
+            background: var(--bg-gradient);
+            color: var(--text-main);
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+            transition: background 0.6s var(--slow-ease), color 0.4s var(--slow-ease);
+        }
+
+        /* Ambient Soft Glowing Background Orbs */
+        .bg-orb {
+            position: fixed;
+            border-radius: 9999px;
+            filter: blur(75px);
+            z-index: -1;
+            pointer-events: none;
+            animation: floatOrb 18s ease-in-out infinite alternate;
+        }
+        .orb-1 { width: 420px; height: 420px; top: -100px; left: -100px; background: var(--bg-mesh-1); }
+        .orb-2 { width: 380px; height: 380px; top: 35%; right: -120px; background: var(--bg-mesh-2); animation-delay: -6s; }
+        .orb-3 { width: 440px; height: 440px; bottom: -140px; left: 25%; background: var(--bg-mesh-3); animation-delay: -11s; }
+
+        @keyframes floatOrb {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(35px, 28px) scale(1.08); }
+        }
+
+        /* Theme-aware Surface Classes */
+        .pv-card {
+            background: var(--card-bg);
+            border: 1.5px solid var(--card-border);
+            color: var(--text-main);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+        .pv-soft {
+            background: var(--card-soft);
+            border: 1.5px solid var(--card-border);
+            color: var(--text-main);
+        }
+        .pv-header {
+            background: var(--header-bg);
+            border-bottom: 1.5px solid var(--card-border);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .pv-sub { color: var(--text-sub); }
+        .pv-input {
+            background: var(--input-bg);
+            color: var(--text-main);
+            border: 2px solid var(--card-border);
+        }
+        .pv-input:focus {
+            border-color: var(--accent);
+            outline: none;
+        }
+        .pv-accent-btn {
+            background: var(--accent);
+            color: #FFFFFF;
+        }
+        .pv-accent-btn:hover {
+            background: var(--accent-hover);
+        }
+
+        /* Smooth Slow-motion Transitions */
+        .slow-transition {
+            transition: all 0.45s var(--slow-ease);
+        }
+
+        @keyframes slowGlideUp {
+            0% { opacity: 0; transform: translateY(18px) scale(0.99); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .animate-slow-enter {
+            animation: slowGlideUp 0.55s var(--slow-ease) forwards;
+        }
+
+        /* 3D Flashcards & Memory Cards */
+        .perspective-1200 { perspective: 1200px; }
+        .card-3d-inner {
+            transform-style: preserve-3d;
+            transition: transform 0.65s var(--slow-ease);
+        }
+        .card-face {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .card-back { transform: rotateY(180deg); }
+        .is-flipped { transform: rotateY(180deg); }
+
+        /* Cute Anime Praise Floating Banner */
+        @keyframes animeBannerIn {
+            0% { opacity: 0; transform: translate(-50%, -18px) scale(0.86); }
+            16% { opacity: 1; transform: translate(-50%, 0) scale(1.03); }
+            26% { transform: translate(-50%, 0) scale(1); }
+            84% { opacity: 1; transform: translate(-50%, 0) scale(1); }
+            100% { opacity: 0; transform: translate(-50%, -18px) scale(0.95); }
+        }
+        .anime-praise-pop {
+            animation: animeBannerIn 2.6s var(--slow-ease) forwards;
+        }
+
+        /* Sparkle Particles */
+        @keyframes starScatter {
+            0% { opacity: 1; transform: translate(0, 0) scale(1) rotate(0deg); }
+            100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(0.3) rotate(180deg); }
+        }
+        .star-particle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            animation: starScatter 1s var(--slow-ease) forwards;
+        }
+
+        /* Wrong shake animation */
+        @keyframes shakeX {
+            0%, 100% { transform: translateX(0); }
+            20% { transform: translateX(-6px); }
+            40% { transform: translateX(6px); }
+            60% { transform: translateX(-4px); }
+            80% { transform: translateX(4px); }
+        }
+        .animate-shake { animation: shakeX 0.35s ease; }
+
+        /* Falling Meteor Game Arena */
+        .meteor-sky {
+            background: radial-gradient(circle at 50% 0%, #312E81 0%, #0F172A 80%);
+            position: relative;
+            overflow: hidden;
+        }
+        .meteor-item {
+            position: absolute;
+            transform: translateX(-50%);
+            transition: left 0.2s ease;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 7px; height: 7px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.45); border-radius: 9999px; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body data-theme="sunrise" class="flex flex-col antialiased">
+
+    <!-- Ambient Background Orbs -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <!-- Anime Praise Floating Banner -->
+    <div id="anime-praise-container" class="fixed top-20 left-1/2 z-50 pointer-events-none"></div>
+
+    <!-- Gentle Toast Notification -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none max-w-xs"></div>
+
+    <!-- ========================================================
+         HEADER & NAVIGATION
+    ========================================================= -->
+    <header class="sticky top-0 z-40 pv-header shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-2">
+            <!-- Brand: PhongVu English -->
+            <div class="flex items-center gap-3 cursor-pointer" onclick="switchTab('dashboard')">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-600 via-violet-600 to-rose-500 text-white flex items-center justify-center shadow-lg shadow-indigo-500/25 slow-transition hover:scale-105">
+                    <i class="fa-solid fa-graduation-cap text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="font-display font-extrabold text-lg sm:text-xl tracking-tight leading-tight">
+                        PhongVu <span class="bg-gradient-to-r from-indigo-600 to-rose-500 bg-clip-text text-transparent">English</span>
+                    </h1>
+                    <p class="text-[11px] sm:text-xs pv-sub font-medium">Chinh phục Tiếng Anh Lớp 9 &amp; Ôn Thi Vào 10</p>
+                </div>
+            </div>
+
+            <!-- Right Controls: Theme Picker, Sound/Voice, Streak, Stars -->
+            <div class="flex items-center gap-1.5 sm:gap-2.5">
+                <!-- Background Theme Switcher -->
+                <div class="flex items-center gap-1 p-1 rounded-full pv-soft" title="Đổi nền giao diện đẹp mắt">
+                    <button onclick="setTheme('sunrise')" id="theme-btn-sunrise" class="w-6 h-6 rounded-full bg-gradient-to-br from-indigo-300 via-pink-200 to-emerald-200 border-2 border-indigo-600 slow-transition" title="Bình Minh Đà Lạt"></button>
+                    <button onclick="setTheme('aurora')" id="theme-btn-aurora" class="w-6 h-6 rounded-full bg-gradient-to-br from-slate-900 via-indigo-800 to-fuchsia-700 border-2 border-transparent slow-transition" title="Đêm Sao Aurora"></button>
+                    <button onclick="setTheme('forest')" id="theme-btn-forest" class="w-6 h-6 rounded-full bg-gradient-to-br from-emerald-300 to-sky-300 border-2 border-transparent slow-transition" title="Rừng Thông Xanh"></button>
+                    <button onclick="setTheme('warm')" id="theme-btn-warm" class="w-6 h-6 rounded-full bg-gradient-to-br from-amber-200 to-rose-200 border-2 border-transparent slow-transition" title="Kem Sữa Dịu Mắt"></button>
+                </div>
+
+                <!-- Sound / Anime Praise Toggle -->
+                <button id="toggle-anime-voice" onclick="toggleAnimeVoiceSetting()" class="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full bg-rose-500/15 border border-rose-400/40 text-rose-600 dark:text-rose-300 text-xs font-bold slow-transition hover:bg-rose-500/25" title="Bật/tắt âm thanh & giọng khen tiếng Việt">
+                    <i class="fa-solid fa-music"></i>
+                    <span class="hidden md:inline">Khen thưởng:</span>
+                    <span id="anime-voice-label">Bật</span>
+                </button>
+
+                <!-- Streak Flame -->
+                <div class="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-600 text-xs font-extrabold" title="Chuỗi ngày luyện tập liên tục">
+                    <i class="fa-solid fa-fire text-orange-500"></i>
+                    <span id="header-streak">1</span>
+                    <span class="hidden lg:inline">ngày</span>
+                </div>
+
+                <!-- Stars / XP -->
+                <div class="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full bg-indigo-500/15 border border-indigo-500/35 text-indigo-600 text-xs font-extrabold" title="Tổng điểm sao XP">
+                    <i class="fa-solid fa-star text-amber-400"></i>
+                    <span id="header-stars">0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Clean 5-Tab Navigation Bar -->
+        <nav class="max-w-6xl mx-auto px-4 sm:px-6 flex overflow-x-auto no-scrollbar gap-1.5 sm:gap-2 pb-2.5">
+            <button onclick="switchTab('dashboard')" id="nav-dashboard" class="nav-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap slow-transition flex items-center gap-2">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Tiến Trình &amp; Chuỗi</span>
+            </button>
+            <button onclick="switchTab('vocab')" id="nav-vocab" class="nav-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap slow-transition flex items-center gap-2">
+                <i class="fa-solid fa-book-open"></i>
+                <span>Học Từ &amp; Nghe Viết</span>
+            </button>
+            <button onclick="switchTab('games')" id="nav-games" class="nav-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap slow-transition flex items-center gap-2">
+                <i class="fa-solid fa-gamepad"></i>
+                <span>9 Trò Chơi Từ Vựng</span>
+            </button>
+            <button onclick="switchTab('tenses')" id="nav-tenses" class="nav-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap slow-transition flex items-center gap-2">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span>Các Thì (6 – 9)</span>
+            </button>
+            <button onclick="switchTab('exam')" id="nav-exam" class="nav-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap slow-transition flex items-center gap-2">
+                <i class="fa-solid fa-file-pen"></i>
+                <span>Đề Trắc Nghiệm</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ========================================================
+         MAIN WORKSPACE
+    ========================================================= -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+        <!-- ====================================================
+             TAB 1: DASHBOARD, STREAK & DAILY PROGRESS TRACKER
+        ===================================================== -->
+        <section id="view-dashboard" class="animate-slow-enter space-y-6">
+
+            <!-- Hero Motivation Banner + Rank + Daily Goal -->
+            <div class="rounded-3xl pv-card p-6 sm:p-8 shadow-xl shadow-indigo-900/5 relative overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center relative z-10">
+                    <div class="lg:col-span-7 space-y-4">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span id="user-rank-badge" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 text-white text-xs font-bold shadow-sm">
+                                <i class="fa-solid fa-shield-halved"></i> Cấp 1 • Tân Binh Chăm Chỉ
+                            </span>
+                            <span id="voice-status-chip" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full pv-soft text-[11px] font-semibold pv-sub">
+                                <i class="fa-solid fa-volume-high text-emerald-500"></i> Kiểm tra giọng đọc...
+                            </span>
+                        </div>
+
+                        <h2 class="font-display text-2xl sm:text-4xl font-extrabold leading-tight">
+                            Chào mừng đến với <span class="bg-gradient-to-r from-indigo-600 via-violet-600 to-rose-500 bg-clip-text text-transparent">PhongVu English</span>!
+                        </h2>
+                        <p class="text-sm sm:text-base pv-sub leading-relaxed">
+                            Mỗi ngày chinh phục một mục tiêu nhỏ, giữ vững chuỗi <strong>Streak</strong> rực lửa cùng <strong>40 từ vựng trọng tâm</strong>, <strong>9 thì lớp 6–9</strong> và <strong>9 trò chơi tương tác</strong> siêu cuốn.
+                        </p>
+
+                        <!-- Level XP Bar -->
+                        <div class="p-4 rounded-2xl pv-soft space-y-2">
+                            <div class="flex items-center justify-between text-xs font-bold">
+                                <span id="level-progress-label">Tiến độ lên cấp tiếp theo</span>
+                                <span id="level-xp-text" class="text-indigo-600">0 / 100 XP</span>
+                            </div>
+                            <div class="w-full h-3 rounded-full bg-slate-200/80 overflow-hidden">
+                                <div id="level-xp-bar" class="h-full rounded-full bg-gradient-to-r from-indigo-500 via-violet-500 to-rose-500 slow-transition" style="width: 0%"></div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-3 pt-1">
+                            <button onclick="switchTab('games')" class="px-5 py-3 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white text-sm font-bold shadow-lg shadow-indigo-500/25 slow-transition flex items-center gap-2">
+                                <i class="fa-solid fa-gamepad"></i>
+                                <span>Chơi 9 Trò Chơi Ngay</span>
+                            </button>
+                            <button onclick="switchTab('vocab')" class="px-5 py-3 rounded-2xl pv-soft hover:border-indigo-400 text-sm font-bold slow-transition flex items-center gap-2">
+                                <i class="fa-solid fa-headphones text-rose-500"></i>
+                                <span>Luyện Từ Vựng &amp; Nghe Viết</span>
+                            </button>
+                            <button onclick="testCuteReward()" class="px-4 py-3 rounded-2xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-400/30 text-rose-600 text-xs sm:text-sm font-bold slow-transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                <span>Thử âm thanh khen</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right: Today's Goal Progress Ring & Streak Card -->
+                    <div class="lg:col-span-5 grid grid-cols-2 gap-3.5">
+                        <div class="p-5 rounded-3xl bg-gradient-to-br from-orange-500 to-rose-500 text-white shadow-lg shadow-rose-500/25 flex flex-col justify-between">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-bold uppercase tracking-wider opacity-90">Chuỗi ngày</span>
+                                <i class="fa-solid fa-fire text-2xl text-amber-200"></i>
+                            </div>
+                            <div class="my-3">
+                                <p class="font-display text-4xl font-extrabold"><span id="dash-streak-big">1</span> <span class="text-base font-semibold">ngày</span></p>
+                                <p class="text-xs opacity-90 mt-1">Kỷ lục: <strong id="dash-best-streak">1</strong> ngày</p>
+                            </div>
+                            <div class="text-[11px] bg-white/20 rounded-xl px-2.5 py-1.5 font-semibold">
+                                Đừng để chuỗi tắt lửa nha! 🔥
+                            </div>
+                        </div>
+
+                        <div class="p-5 rounded-3xl pv-soft flex flex-col justify-between">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-bold uppercase tracking-wider pv-sub">Mục tiêu hôm nay</span>
+                                <i class="fa-solid fa-bullseye text-indigo-500 text-lg"></i>
+                            </div>
+                            <div class="my-3 text-center">
+                                <p class="font-display text-3xl font-extrabold text-indigo-600"><span id="dash-today-xp">0</span><span class="text-sm pv-sub font-semibold"> / 60 XP</span></p>
+                                <div class="w-full h-2.5 rounded-full bg-slate-200/80 mt-2.5 overflow-hidden">
+                                    <div id="dash-today-bar" class="h-full bg-emerald-500 rounded-full slow-transition" style="width: 0%"></div>
+                                </div>
+                            </div>
+                            <p id="dash-today-msg" class="text-[11px] pv-sub font-semibold text-center">Cố lên! Làm thêm bài tập nhé!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 KPI Stats Cards -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="p-5 rounded-3xl pv-card shadow-sm">
+                    <div class="w-10 h-10 rounded-2xl bg-emerald-500/15 text-emerald-600 flex items-center justify-center text-lg mb-3">
+                        <i class="fa-solid fa-check-double"></i>
+                    </div>
+                    <p class="text-xs font-semibold pv-sub">Từ vựng đã thuộc</p>
+                    <p class="font-display text-2xl sm:text-3xl font-extrabold mt-1"><span id="stat-mastered">0</span> <span class="text-sm font-medium pv-sub">/ 40</span></p>
+                </div>
+
+                <div class="p-5 rounded-3xl pv-card shadow-sm">
+                    <div class="w-10 h-10 rounded-2xl bg-indigo-500/15 text-indigo-600 flex items-center justify-center text-lg mb-3">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <p class="text-xs font-semibold pv-sub">Câu đúng hôm nay</p>
+                    <p class="font-display text-2xl sm:text-3xl font-extrabold mt-1" id="stat-today-correct">0</p>
+                </div>
+
+                <div class="p-5 rounded-3xl pv-card shadow-sm">
+                    <div class="w-10 h-10 rounded-2xl bg-amber-500/15 text-amber-600 flex items-center justify-center text-lg mb-3">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </div>
+                    <p class="text-xs font-semibold pv-sub">Thì (6–9) đã luyện</p>
+                    <p class="font-display text-2xl sm:text-3xl font-extrabold mt-1"><span id="stat-tenses">0</span> <span class="text-sm font-medium pv-sub">/ 9</span></p>
+                </div>
+
+                <div class="p-5 rounded-3xl pv-card shadow-sm">
+                    <div class="w-10 h-10 rounded-2xl bg-rose-500/15 text-rose-600 flex items-center justify-center text-lg mb-3">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <p class="text-xs font-semibold pv-sub">Điểm thi cao nhất</p>
+                    <p class="font-display text-2xl sm:text-3xl font-extrabold mt-1"><span id="stat-best-exam">0</span><span class="text-sm font-medium pv-sub">/10</span></p>
+                </div>
+            </div>
+
+            <!-- Daily Missions + 7-Day Chart + 28-Day Heatmap -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Daily Missions -->
+                <div class="lg:col-span-5 rounded-3xl pv-card p-6 shadow-sm space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="font-display font-extrabold text-lg flex items-center gap-2">
+                            <i class="fa-solid fa-list-check text-indigo-500"></i> Nhiệm Vụ Hôm Nay
+                        </h3>
+                        <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-indigo-500/15 text-indigo-600">Tự động cập nhật</span>
+                    </div>
+                    <div id="daily-missions-list" class="space-y-3"></div>
+                </div>
+
+                <!-- Weekly Bar Chart & 28-Day Consistency Heatmap -->
+                <div class="lg:col-span-7 rounded-3xl pv-card p-6 shadow-sm space-y-6">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="font-display font-extrabold text-lg flex items-center gap-2">
+                                <i class="fa-solid fa-calendar-week text-rose-500"></i> Tiến Trình Luyện Tập 7 Ngày Qua
+                            </h3>
+                            <span class="text-xs pv-sub font-semibold">Đơn vị: XP mỗi ngày</span>
+                        </div>
+                        <div id="weekly-chart" class="grid grid-cols-7 gap-2 sm:gap-3 items-end h-36 pt-4 px-2 rounded-2xl pv-soft"></div>
+                    </div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-2.5">
+                            <h4 class="font-bold text-sm flex items-center gap-2">
+                                <i class="fa-solid fa-calendar-days text-emerald-500"></i> Lịch Chăm Chỉ 28 Ngày Gần Nhất
+                            </h4>
+                            <div class="flex items-center gap-1 text-[10px] pv-sub font-semibold">
+                                <span>Ít</span>
+                                <span class="w-3 h-3 rounded bg-slate-200 inline-block"></span>
+                                <span class="w-3 h-3 rounded bg-emerald-300 inline-block"></span>
+                                <span class="w-3 h-3 rounded bg-emerald-500 inline-block"></span>
+                                <span class="w-3 h-3 rounded bg-indigo-600 inline-block"></span>
+                                <span>Nhiều</span>
+                            </div>
+                        </div>
+                        <div id="heatmap-grid" class="grid grid-cols-14 gap-1.5"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====================================================
+             TAB 2: VOCABULARY STUDIO (3 MEMORIZATION MODES)
+        ===================================================== -->
+        <section id="view-vocab" class="hidden animate-slow-enter space-y-6">
+            <!-- Sub-mode selector + Filter -->
+            <div class="rounded-3xl pv-card p-5 sm:p-6 shadow-sm space-y-4">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div>
+                        <h2 class="font-display text-2xl font-extrabold">Phòng Học Từ Vựng Đa Phương Pháp</h2>
+                        <p class="text-xs sm:text-sm pv-sub mt-1">Chọn cách học thuộc phù hợp nhất: Nghe chép chính tả, Phân loại 3 hộp trí nhớ, hoặc Nhìn nghĩa tự gõ từ.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="setVocabMode('dictation')" id="vmode-dictation" class="vmode-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold slow-transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-headphones"></i> Nghe &amp; Viết
+                        </button>
+                        <button onclick="setVocabMode('boxes')" id="vmode-boxes" class="vmode-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold slow-transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-boxes-stacked"></i> 3 Hộp Trí Nhớ
+                        </button>
+                        <button onclick="setVocabMode('recall')" id="vmode-recall" class="vmode-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold slow-transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-brain"></i> Nhìn Nghĩa Gõ Từ
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="flex flex-wrap items-center gap-2 pt-3 border-t border-slate-200/40">
+                    <span class="text-xs font-bold pv-sub mr-1">Bộ từ:</span>
+                    <button onclick="setVocabFilter('all')" class="dict-cat-btn px-3.5 py-1.5 rounded-xl text-xs font-bold slow-transition" data-cat="all">Tất cả (40)</button>
+                    <button onclick="setVocabFilter('common')" class="dict-cat-btn px-3.5 py-1.5 rounded-xl text-xs font-bold slow-transition" data-cat="common">Phổ biến nhất (20)</button>
+                    <button onclick="setVocabFilter('grade9')" class="dict-cat-btn px-3.5 py-1.5 rounded-xl text-xs font-bold slow-transition" data-cat="grade9">Trọng tâm Lớp 9 (20)</button>
+                    <button onclick="setVocabFilter('unmastered')" class="dict-cat-btn px-3.5 py-1.5 rounded-xl text-xs font-bold slow-transition" data-cat="unmastered">Từ chưa thuộc</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Left Main Practice Area -->
+                <div id="vocab-main-panel" class="lg:col-span-7 rounded-3xl pv-card p-6 sm:p-8 shadow-sm"></div>
+
+                <!-- Right Word List Sidebar -->
+                <div class="lg:col-span-5 rounded-3xl pv-card p-5 sm:p-6 shadow-sm flex flex-col max-h-[640px]">
+                    <div class="flex items-center justify-between mb-3 pb-3 border-b border-slate-200/40">
+                        <h3 class="font-display font-extrabold text-base">Kho Từ Vựng (<span id="sidebar-word-count">40</span>)</h3>
+                        <span class="text-xs pv-sub">Bấm vào từ để học</span>
+                    </div>
+                    <div id="vocab-list-sidebar" class="flex-1 overflow-y-auto space-y-2 pr-1"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====================================================
+             TAB 3: 9 ENGAGING VOCABULARY GAMES ARCADE
+        ===================================================== -->
+        <section id="view-games" class="hidden animate-slow-enter space-y-6">
+            <div class="rounded-3xl pv-card p-5 sm:p-6 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                    <div>
+                        <h2 class="font-display text-2xl font-extrabold">9 Trò Chơi Từ Vựng Siêu Cuốn</h2>
+                        <p class="text-xs sm:text-sm pv-sub">Vừa chơi vừa nạp sâu từ vựng vào trí nhớ dài hạn — trả lời đúng nhận sao XP &amp; hiệu ứng khen thưởng!</p>
+                    </div>
+                    <span class="px-3.5 py-1.5 rounded-full bg-amber-500/15 text-amber-600 text-xs font-extrabold self-start sm:self-center">
+                        <i class="fa-solid fa-bolt mr-1"></i> Mỗi game +5 đến +20 XP
+                    </span>
+                </div>
+
+                <!-- 9 Game Mode Cards Grid -->
+                <div class="grid grid-cols-3 sm:grid-cols-3 lg:grid-cols-9 gap-2">
+                    <button onclick="selectGameMode(1)" id="gmode-btn-1" class="gmode-btn p-2.5 rounded-2xl text-left slow-transition">
+                        <div class="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center text-xs mb-1.5"><i class="fa-solid fa-clone"></i></div>
+                        <p class="text-[11px] font-extrabold leading-tight">1. Thẻ 3D</p>
+                        <p class="text-[10px] pv-sub mt-0.5 truncate">Lật &amp; nhớ</p>
+                    </button>
+
+                    <button onclick="selectGameMode(2)" id="gmode-btn-2" class="gmode-btn p-2.5 rounded-2xl text-left slow-transition">
+                        <div class="w-8 h-8 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-xs mb-1.5"><i class="fa-solid fa-stopwatch"></i></div>
+                        <p class="text-[11px] font-extrabold leading-tight">2. Đua 60s</p>
+                        <p class="text-[10px] pv-sub mt-0.5 truncate">Trắc nghiệm</p>
+                    </button>
+
+                    <button onclick="selectGameMode(3)" id="gmode-btn-3" class="gmode-btn p-2.5 rounded-2xl text-left slow-transition">
+                        <div class="w-8 h-8 rounded-xl bg-violet-600 text-white flex items-center justify-center text-xs mb-1.5"><i class="fa-solid fa-meteor"></i></div>
+                        <p class="text-[11px] font-extrabold leading-tight">3. Sao Băng</p>
+                        <p class="text-[10px] pv-sub mt-0.5 truncate">Bắn từ rơi</p>
+                    </button>
+
+                    <button onclick="selectGameMode(4)" id="gmode-btn-4" class="gmode-btn p-2.5 rounded-2xl text-left slow-transition">
+                        <div class="w-8 h-8 rounded-xl bg-rose-500 text-white flex items-center justify-center text-xs mb-1.5"><i class="fa-solid fa-border-all"></i></div>
+                        <p class="text-[11px] font-extrabold leading-tight">4. Lật 12 Ô</p>
+                        <p class="text-[10px] pv-sub mt-0.5 truncate">Trí nhớ 4x3</p>
+                    </button>
+
+                    <button onclick="selectGameMode(5)" id="gmode-btn-5" class="gmode-btn p-2.5 rounded-2xl text-left slow-transition">
+                        <div class="w-8 h-8 rounded-xl bg-amber-500 text-white flex items-center justify-center text-xs mb-1.5"><i class="fa-solid fa-keyboard"></i></div>
+                        <p class="text-[11px] font-extrabold leading-tight">5. Cứu Chữ</p>
+                        <p class="text-[10px] pv-sub mt-0.5 truncate">Điền khuyết</p>
+                    </button>
+
+                    <button onclick="selectGameMode(6)" id="gmode-btn-6" class="gmode-btn p-2.5 rounded-2xl text-left slow-transition">
+                        <div class="w-8 h-8 rounded-xl bg-sky-500 text-white flex items-center justify-center text-xs mb-1.5"><i class="fa-solid fa-link"></i></div>
+                        <p class="text-[11px] font-extrabold leading-tight">6. Bong Bóng</p>
+                        <p class="text-[10px] pv-sub mt-0.5 truncate">Nối 5 cặp</p>
+                    </button>
+
+                    <button onclick="selectGameMode(7)" id="gmode-btn-7" class="gmode-btn p-2.5 rounded-2xl text-left slow-transition">
+                        <div class="w-8 h-8 rounded-xl bg-fuchsia-600 text-white flex items-center justify-center text-xs mb-1.5"><i class="fa-solid fa-shuffle"></i></div>
+                        <p class="text-[11px] font-extrabold leading-tight">7. Xếp Chữ</p>
+                        <p class="text-[10px] pv-sub mt-0.5 truncate">Thẻ ký tự</p>
+                    </button>
+
+                    <button onclick="selectGameMode(8)" id="gmode-btn-8" class="gmode-btn p-2.5 rounded-2xl text-left slow-transition">
+                        <div class="w-8 h-8 rounded-xl bg-teal-600 text-white flex items-center justify-center text-xs mb-1.5"><i class="fa-solid fa-pen-nib"></i></div>
+                        <p class="text-[11px] font-extrabold leading-tight">8. Ngữ Cảnh</p>
+                        <p class="text-[10px] pv-sub mt-0.5 truncate">Điền câu 9</p>
+                    </button>
+
+                    <button onclick="selectGameMode(9)" id="gmode-btn-9" class="gmode-btn p-2.5 rounded-2xl text-left slow-transition">
+                        <div class="w-8 h-8 rounded-xl bg-orange-500 text-white flex items-center justify-center text-xs mb-1.5"><i class="fa-solid fa-bolt"></i></div>
+                        <p class="text-[11px] font-extrabold leading-tight">9. Đúng/Sai</p>
+                        <p class="text-[10px] pv-sub mt-0.5 truncate">Phản xạ 5s</p>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Active Game Stage -->
+            <div id="game-arena" class="rounded-3xl pv-card p-5 sm:p-8 shadow-lg min-h-[450px] flex flex-col justify-center"></div>
+        </section>
+
+        <!-- ====================================================
+             TAB 4: TENSES MASTERY (GRADE 6 - 9)
+        ===================================================== -->
+        <section id="view-tenses" class="hidden animate-slow-enter space-y-6">
+            <div class="rounded-3xl pv-card p-5 sm:p-6 shadow-sm">
+                <h2 class="font-display text-2xl font-extrabold">Trọn Bộ 9 Thì &amp; Cấu Trúc Tiếng Anh (Lớp 6 – 9)</h2>
+                <p class="text-xs sm:text-sm pv-sub mt-1">Bảng công thức rõ ràng, dấu hiệu nhận biết tô nổi bật, nghe câu ví dụ chuẩn và làm bài tập chia động từ ngay tại chỗ.</p>
+                <div id="tense-pills" class="flex flex-wrap gap-2 mt-4"></div>
+            </div>
+
+            <div id="tense-detail-box" class="grid grid-cols-1 lg:grid-cols-12 gap-6"></div>
+        </section>
+
+        <!-- ====================================================
+             TAB 5: COMPREHENSIVE MOCK EXAM (TRẮC NGHIỆM TỔNG HỢP)
+        ===================================================== -->
+        <section id="view-exam" class="hidden animate-slow-enter space-y-6">
+            <div id="exam-container" class="rounded-3xl pv-card p-6 sm:p-8 shadow-lg"></div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="pv-header py-5 text-center text-xs pv-sub mt-8">
+        <p class="font-display font-bold text-sm mb-0.5">PhongVu English — Kiên trì mỗi ngày, bứt phá điểm số vào lớp 10!</p>
+        <p>Thiết kế tối ưu dễ đọc • 40 Từ vựng trọng tâm • 9 Thì Lớp 6–9 • 9 Trò chơi tương tác</p>
+    </footer>
+
+    <!-- ========================================================
+         COMPLETE, ZERO-ERROR JAVASCRIPT ENGINE
+    ========================================================= -->
+    <script>
+        // ======================================================
+        // 1. 40 ESSENTIAL VOCABULARY WORDS (20 COMMON + 20 GRADE 9)
+        // ======================================================
+        const VOCABULARY = [
+            // 20 Most Common Words
+            { id: 'w1', cat: 'common', word: 'important', phonetic: '/ɪmˈpɔː.tənt/', meaning: 'Quan trọng (adj)', example: 'Learning vocabulary every day is very important.', exampleVi: 'Học từ vựng mỗi ngày thì rất quan trọng.' },
+            { id: 'w2', cat: 'common', word: 'different', phonetic: '/ˈdɪf.ər.ənt/', meaning: 'Khác nhau, khác biệt (adj)', example: 'People from different regions have different accents.', exampleVi: 'Người từ các vùng khác nhau có giọng điệu khác nhau.' },
+            { id: 'w3', cat: 'common', word: 'improve', phonetic: '/ɪmˈpruːv/', meaning: 'Cải thiện, nâng cao (v)', example: 'Listening to English songs helps improve my pronunciation.', exampleVi: 'Nghe nhạc tiếng Anh giúp cải thiện phát âm của tôi.' },
+            { id: 'w4', cat: 'common', word: 'knowledge', phonetic: '/ˈnɒl.ɪdʒ/', meaning: 'Kiến thức, sự hiểu biết (n)', example: 'Reading books expands your knowledge about the world.', exampleVi: 'Đọc sách mở rộng kiến thức của bạn về thế giới.' },
+            { id: 'w5', cat: 'common', word: 'experience', phonetic: '/ɪkˈspɪə.ri.əns/', meaning: 'Kinh nghiệm, trải nghiệm (n)', example: 'Traveling to Da Lat was a wonderful experience.', exampleVi: 'Du lịch đến Đà Lạt là một trải nghiệm tuyệt vời.' },
+            { id: 'w6', cat: 'common', word: 'confident', phonetic: '/ˈkɒn.fɪ.dənt/', meaning: 'Tự tin (adj)', example: 'She feels confident when speaking English in class.', exampleVi: 'Cô ấy cảm thấy tự tin khi nói tiếng Anh trong lớp.' },
+            { id: 'w7', cat: 'common', word: 'necessary', phonetic: '/ˈnes.ə.ser.i/', meaning: 'Cần thiết, thiết yếu (adj)', example: 'Sleep is necessary for good health and memory.', exampleVi: 'Giấc ngủ rất cần thiết cho sức khỏe tốt và trí nhớ.' },
+            { id: 'w8', cat: 'common', word: 'advantage', phonetic: '/ədˈvɑːn.tɪdʒ/', meaning: 'Lợi thế, ưu điểm (n)', example: 'Speaking two languages is a great advantage.', exampleVi: 'Nói được hai ngôn ngữ là một lợi thế lớn.' },
+            { id: 'w9', cat: 'common', word: 'decision', phonetic: '/dɪˈsɪʒ.ən/', meaning: 'Sự quyết định (n)', example: 'Choosing the right high school is a big decision.', exampleVi: 'Chọn đúng trường cấp 3 là một quyết định lớn.' },
+            { id: 'w10', cat: 'common', word: 'discover', phonetic: '/dɪˈskʌv.ər/', meaning: 'Khám phá, phát hiện (v)', example: 'Tourists love to discover hidden waterfalls in Lam Dong.', exampleVi: 'Du khách thích khám phá những thác nước ẩn mình ở Lâm Đồng.' },
+            { id: 'w11', cat: 'common', word: 'achieve', phonetic: '/əˈtʃiːv/', meaning: 'Đạt được, giành được (v)', example: 'You can achieve your goal if you study consistently.', exampleVi: 'Bạn có thể đạt được mục tiêu nếu học tập kiên trì.' },
+            { id: 'w12', cat: 'common', word: 'successful', phonetic: '/səkˈses.fəl/', meaning: 'Thành công (adj)', example: 'Hard work will make you successful in the future.', exampleVi: 'Làm việc chăm chỉ sẽ giúp bạn thành công trong tương lai.' },
+            { id: 'w13', cat: 'common', word: 'opportunity', phonetic: '/ˌɒp.əˈtʃuː.nə.ti/', meaning: 'Cơ hội, thời cơ (n)', example: 'This exam is a great opportunity to show your ability.', exampleVi: 'Kỳ thi này là cơ hội tuyệt vời để thể hiện năng lực của bạn.' },
+            { id: 'w14', cat: 'common', word: 'challenge', phonetic: '/ˈtʃæl.ɪndʒ/', meaning: 'Thử thách, thách thức (n)', example: 'Every challenge helps us grow stronger.', exampleVi: 'Mỗi thử thách đều giúp chúng ta trưởng thành mạnh mẽ hơn.' },
+            { id: 'w15', cat: 'common', word: 'remember', phonetic: '/rɪˈmem.bər/', meaning: 'Ghi nhớ, nhớ lại (v)', example: 'Please remember to review irregular verbs tonight.', exampleVi: 'Vui lòng nhớ ôn lại động từ bất quy tắc tối nay.' },
+            { id: 'w16', cat: 'common', word: 'develop', phonetic: '/dɪˈvel.əp/', meaning: 'Phát triển (v)', example: 'Daily practice helps you develop strong language skills.', exampleVi: 'Luyện tập hằng ngày giúp bạn phát triển kỹ năng ngôn ngữ vững chắc.' },
+            { id: 'w17', cat: 'common', word: 'prepare', phonetic: '/prɪˈpeər/', meaning: 'Chuẩn bị (v)', example: 'Students need to prepare carefully for the entrance exam.', exampleVi: 'Học sinh cần chuẩn bị kỹ lưỡng cho kỳ thi tuyển sinh.' },
+            { id: 'w18', cat: 'common', word: 'solution', phonetic: '/səˈluː.ʃən/', meaning: 'Giải pháp, lời giải (n)', example: 'We found a smart solution to the difficult problem.', exampleVi: 'Chúng tôi đã tìm ra một giải pháp thông minh cho bài toán khó.' },
+            { id: 'w19', cat: 'common', word: 'creative', phonetic: '/kriˈeɪ.tɪv/', meaning: 'Sáng tạo (adj)', example: 'She has many creative ideas for the class project.', exampleVi: 'Cô ấy có nhiều ý tưởng sáng tạo cho dự án của lớp.' },
+            { id: 'w20', cat: 'common', word: 'effort', phonetic: '/ˈef.ət/', meaning: 'Sự nỗ lực, cố gắng (n)', example: 'Success requires daily effort and patience.', exampleVi: 'Thành công đòi hỏi sự nỗ lực hằng ngày và tính kiên nhẫn.' },
+
+            // 20 Grade 9 Core Curriculum Words
+            { id: 'w21', cat: 'grade9', word: 'environment', phonetic: '/ɪnˈvaɪ.rən.mənt/', meaning: 'Môi trường (n)', example: 'We must protect our local environment.', exampleVi: 'Chúng ta phải bảo vệ môi trường địa phương.' },
+            { id: 'w22', cat: 'grade9', word: 'pollution', phonetic: '/pəˈluː.ʃən/', meaning: 'Sự ô nhiễm (n)', example: 'Planting more trees helps reduce air pollution.', exampleVi: 'Trồng nhiều cây xanh giúp giảm ô nhiễm không khí.' },
+            { id: 'w23', cat: 'grade9', word: 'preserve', phonetic: '/prɪˈzɜːv/', meaning: 'Bảo tồn, giữ gìn (v)', example: 'We should preserve traditional craft villages.', exampleVi: 'Chúng ta nên bảo tồn các làng nghề truyền thống.' },
+            { id: 'w24', cat: 'grade9', word: 'traditional', phonetic: '/trəˈdɪʃ.ən.əl/', meaning: 'Thuộc về truyền thống (adj)', example: 'Ao Dai is our traditional national costume.', exampleVi: 'Áo dài là trang phục truyền thống dân tộc của chúng ta.' },
+            { id: 'w25', cat: 'grade9', word: 'convenient', phonetic: '/kənˈviː.ni.ənt/', meaning: 'Thuận tiện, tiện lợi (adj)', example: 'Public transport is becoming more convenient.', exampleVi: 'Giao thông công cộng đang trở nên thuận tiện hơn.' },
+            { id: 'w26', cat: 'grade9', word: 'communicate', phonetic: '/kəˈmjuː.nɪ.keɪt/', meaning: 'Giao tiếp, liên lạc (v)', example: 'English helps people communicate across countries.', exampleVi: 'Tiếng Anh giúp mọi người giao tiếp xuyên quốc gia.' },
+            { id: 'w27', cat: 'grade9', word: 'encourage', phonetic: '/ɪnˈkʌr.ɪdʒ/', meaning: 'Khuyến khích, động viên (v)', example: 'Our teacher always encourages us to ask questions.', exampleVi: 'Giáo viên luôn khuyến khích chúng tôi đặt câu hỏi.' },
+            { id: 'w28', cat: 'grade9', word: 'attraction', phonetic: '/əˈtræk.ʃən/', meaning: 'Điểm thu hút du lịch (n)', example: 'Xuan Huong Lake is a famous tourist attraction.', exampleVi: 'Hồ Xuân Hương là một điểm thu hút khách du lịch nổi tiếng.' },
+            { id: 'w29', cat: 'grade9', word: 'generation', phonetic: '/ˌdʒen.əˈreɪ.ʃən/', meaning: 'Thế hệ (n)', example: 'The younger generation learns technology very quickly.', exampleVi: 'Thế hệ trẻ học công nghệ rất nhanh.' },
+            { id: 'w30', cat: 'grade9', word: 'celebrate', phonetic: '/ˈsel.ə.breɪt/', meaning: 'Kỷ niệm, ăn mừng (v)', example: 'Families gather to celebrate Lunar New Year.', exampleVi: 'Các gia đình sum họp để ăn mừng Tết Nguyên Đán.' },
+            { id: 'w31', cat: 'grade9', word: 'magnificent', phonetic: '/mæɡˈnɪf.ɪ.sənt/', meaning: 'Tráng lệ, nguy nga (adj)', example: 'The view from the mountain top is magnificent.', exampleVi: 'Khung cảnh từ đỉnh núi thật tráng lệ.' },
+            { id: 'w32', cat: 'grade9', word: 'adolescence', phonetic: '/ˌæd.əˈles.əns/', meaning: 'Tuổi vị thành niên (n)', example: 'Adolescence is an important stage of personal growth.', exampleVi: 'Tuổi vị thành niên là giai đoạn quan trọng của sự phát triển.' },
+            { id: 'w33', cat: 'grade9', word: 'heritage', phonetic: '/ˈher.ɪ.tɪdʒ/', meaning: 'Di sản (n)', example: 'Ha Long Bay is a World Natural Heritage site.', exampleVi: 'Vịnh Hạ Long là một Di sản Thiên nhiên Thế giới.' },
+            { id: 'w34', cat: 'grade9', word: 'recognise', phonetic: '/ˈrek.əɡ.naɪz/', meaning: 'Công nhận, nhận ra (v)', example: 'UNESCO recognised the Gong culture in the Central Highlands.', exampleVi: 'UNESCO đã công nhận không gian văn hóa Cồng chiêng Tây Nguyên.' },
+            { id: 'w35', cat: 'grade9', word: 'affordable', phonetic: '/əˈfɔː.də.bəl/', meaning: 'Giá cả phải chăng (adj)', example: 'Homestays offer affordable accommodation for students.', exampleVi: 'Homestay cung cấp chỗ ở giá cả phải chăng cho học sinh.' },
+            { id: 'w36', cat: 'grade9', word: 'independent', phonetic: '/ˌɪn.dɪˈpen.dənt/', meaning: 'Độc lập, tự lập (adj)', example: 'Teenagers should learn to be more independent.', exampleVi: 'Thanh thiếu niên nên học cách trở nên tự lập hơn.' },
+            { id: 'w37', cat: 'grade9', word: 'community', phonetic: '/kəˈmjuː.nə.ti/', meaning: 'Cộng đồng (n)', example: 'Volunteers work together to help the local community.', exampleVi: 'Tình nguyện viên cùng nhau giúp đỡ cộng đồng địa phương.' },
+            { id: 'w38', cat: 'grade9', word: 'fascinating', phonetic: '/ˈfæs.ɪ.neɪ.tɪŋ/', meaning: 'Hấp dẫn, lôi cuốn (adj)', example: 'We watched a fascinating documentary about space.', exampleVi: 'Chúng tôi đã xem một bộ phim tài liệu hấp dẫn về vũ trụ.' },
+            { id: 'w39', cat: 'grade9', word: 'handicraft', phonetic: '/ˈhæn.di.krɑːft/', meaning: 'Đồ thủ công mỹ nghệ (n)', example: 'Tourists enjoy buying local handicraft souvenirs.', exampleVi: 'Du khách thích mua quà lưu niệm thủ công địa phương.' },
+            { id: 'w40', cat: 'grade9', word: 'sustainable', phonetic: '/səˈsteɪ.nə.bəl/', meaning: 'Bền vững (adj)', example: 'Solar energy is a clean and sustainable power source.', exampleVi: 'Năng lượng mặt trời là nguồn điện sạch và bền vững.' }
+        ];
+
+        // ======================================================
+        // 2. 9 ENGLISH TENSES & GRADE 6-9 STRUCTURES
+        // ======================================================
+        const TENSES_DATA = [
+            {
+                id: 'present_simple',
+                name: '1. Hiện tại đơn',
+                fullName: '1. Thì Hiện Tại Đơn (Present Simple)',
+                grade: 'Lớp 6',
+                positive: 'S + V(s/es)  |  S + am/is/are + N/Adj',
+                negative: 'S + do/does + not + V(nguyên mẫu)',
+                question: 'Do/Does + S + V(nguyên mẫu)?',
+                usage: 'Diễn tả thói quen lặp đi lặp lại hằng ngày, sự thật hiển nhiên, chân lý hoặc lịch trình cố định.',
+                signals: ['always', 'usually', 'often', 'sometimes', 'never', 'every day / week'],
+                exampleEn: 'She usually walks to school every morning.',
+                exampleVi: 'Cô ấy thường đi bộ đến trường mỗi sáng.',
+                quiz: {
+                    sentence: 'My father ______ (drink) a cup of coffee every morning before work.',
+                    options: ['drink', 'drinks', 'is drinking', 'drank'],
+                    answer: 1,
+                    explain: 'Có "every morning" (thói quen) và chủ ngữ số ít "My father" nên động từ thêm "s" -> drinks.'
+                }
+            },
+            {
+                id: 'present_continuous',
+                name: '2. Hiện tại tiếp diễn',
+                fullName: '2. Thì Hiện Tại Tiếp Diễn (Present Continuous)',
+                grade: 'Lớp 6',
+                positive: 'S + am / is / are + V-ing',
+                negative: 'S + am / is / are + not + V-ing',
+                question: 'Am / Is / Are + S + V-ing?',
+                usage: 'Diễn tả hành động đang diễn ra ngay lúc nói, hoặc kế hoạch chắc chắn trong tương lai gần.',
+                signals: ['now', 'right now', 'at the moment', 'Look!', 'Listen!'],
+                exampleEn: 'Listen! Someone is playing the piano upstairs.',
+                exampleVi: 'Nghe kìa! Ai đó đang chơi đàn piano ở tầng trên.',
+                quiz: {
+                    sentence: 'Be quiet! The students ______ (take) an English test right now.',
+                    options: ['take', 'took', 'are taking', 'have taken'],
+                    answer: 2,
+                    explain: 'Có mệnh lệnh "Be quiet!" và "right now" -> hành động đang xảy ra -> are taking.'
+                }
+            },
+            {
+                id: 'past_simple',
+                name: '3. Quá khứ đơn',
+                fullName: '3. Thì Quá Khứ Đơn (Past Simple)',
+                grade: 'Lớp 6 & 7',
+                positive: 'S + V2 / V-ed  |  S + was/were + N/Adj',
+                negative: 'S + did not (didn\'t) + V(nguyên mẫu)',
+                question: 'Did + S + V(nguyên mẫu)?',
+                usage: 'Diễn tả hành động đã xảy ra và chấm dứt hoàn toàn trong quá khứ có mốc thời gian xác định.',
+                signals: ['yesterday', 'last night / week / summer', '... ago', 'in 2022'],
+                exampleEn: 'We visited Bao Loc Tea Hills two months ago.',
+                exampleVi: 'Chúng tôi đã thăm đồi chè Bảo Lộc cách đây hai tháng.',
+                quiz: {
+                    sentence: 'Last summer, my family ______ (travel) to Nha Trang by train.',
+                    options: ['travels', 'traveled', 'has traveled', 'will travel'],
+                    answer: 1,
+                    explain: 'Có mốc quá khứ xác định "Last summer" -> dùng Quá khứ đơn -> traveled.'
+                }
+            },
+            {
+                id: 'future_simple',
+                name: '4. Tương lai đơn',
+                fullName: '4. Thì Tương Lai Đơn (Future Simple)',
+                grade: 'Lớp 6 & 7',
+                positive: 'S + will + V(nguyên mẫu)',
+                negative: 'S + will not (won\'t) + V(nguyên mẫu)',
+                question: 'Will + S + V(nguyên mẫu)?',
+                usage: 'Diễn tả quyết định tức thì ngay lúc nói, lời hứa hoặc dự đoán không có căn cứ rõ ràng.',
+                signals: ['tomorrow', 'next week / year', 'in the future', 'I think / promise / hope'],
+                exampleEn: 'I promise I will study harder for the upcoming exam.',
+                exampleVi: 'Tôi hứa tôi sẽ học chăm chỉ hơn cho kỳ thi sắp tới.',
+                quiz: {
+                    sentence: 'I think it ______ (rain) this afternoon, so take an umbrella.',
+                    options: ['rained', 'has rained', 'will rain', 'rains'],
+                    answer: 2,
+                    explain: 'Cấu trúc dự đoán cá nhân "I think..." -> dùng Tương lai đơn -> will rain.'
+                }
+            },
+            {
+                id: 'near_future',
+                name: '5. Tương lai gần',
+                fullName: '5. Thì Tương Lai Gần (Be going to)',
+                grade: 'Lớp 7',
+                positive: 'S + am / is / are + going to + V(nguyên mẫu)',
+                negative: 'S + am / is / are + not + going to + V',
+                question: 'Am / Is / Are + S + going to + V?',
+                usage: 'Diễn tả dự định đã có kế hoạch từ trước hoặc dự đoán có dấu hiệu rõ ràng ở hiện tại.',
+                signals: ['tonight', 'this weekend', 'Look at those dark clouds!'],
+                exampleEn: 'Look at those dark clouds! It is going to rain soon.',
+                exampleVi: 'Nhìn những đám mây đen kìa! Trời sắp mưa rồi.',
+                quiz: {
+                    sentence: 'We have already bought the tickets. We ______ (visit) Hue this weekend.',
+                    options: ['will visit', 'are going to visit', 'visited', 'visit'],
+                    answer: 1,
+                    explain: 'Đã mua vé sẵn (có kế hoạch chuẩn bị trước) -> dùng Tương lai gần -> are going to visit.'
+                }
+            },
+            {
+                id: 'present_perfect',
+                name: '6. Hiện tại hoàn thành',
+                fullName: '6. Thì Hiện Tại Hoàn Thành (Present Perfect)',
+                grade: 'Lớp 7, 8 & 9',
+                positive: 'S + have / has + V3 / V-ed',
+                negative: 'S + have / has + not + V3 / V-ed',
+                question: 'Have / Has + S + V3 / V-ed?',
+                usage: 'Diễn tả hành động bắt đầu ở quá khứ và kéo dài tới hiện tại, hoặc trải nghiệm không rõ thời điểm.',
+                signals: ['since + mốc thời gian', 'for + khoảng thời gian', 'already', 'yet', 'just', 'ever', 'never'],
+                exampleEn: 'I have learned English for four years.',
+                exampleVi: 'Tôi đã học tiếng Anh được bốn năm rồi.',
+                quiz: {
+                    sentence: 'Lan ______ (live) in Da Lat since she was five years old.',
+                    options: ['lives', 'lived', 'has lived', 'is living'],
+                    answer: 2,
+                    explain: 'Có "since + mốc thời gian" -> dấu hiệu kinh điển của Hiện tại hoàn thành -> has lived.'
+                }
+            },
+            {
+                id: 'past_continuous',
+                name: '7. Quá khứ tiếp diễn',
+                fullName: '7. Thì Quá Khứ Tiếp Diễn (Past Continuous)',
+                grade: 'Lớp 8 & 9',
+                positive: 'S + was / were + V-ing',
+                negative: 'S + was / were + not + V-ing',
+                question: 'Was / Were + S + V-ing?',
+                usage: 'Diễn tả hành động đang diễn ra tại giờ cụ thể trong quá khứ, hoặc đang xảy ra thì hành động khác xen vào.',
+                signals: ['at 8 p.m. yesterday', 'at this time last week', 'while', 'when + QKĐ'],
+                exampleEn: 'When the phone rang, I was doing my English homework.',
+                exampleVi: 'Khi điện thoại reo, tôi đang làm bài tập tiếng Anh.',
+                quiz: {
+                    sentence: 'At 9 o\'clock last night, my brother ______ (watch) a documentary.',
+                    options: ['watched', 'was watching', 'has watched', 'watches'],
+                    answer: 1,
+                    explain: 'Có giờ cụ thể trong quá khứ "At 9 o\'clock last night" -> dùng Quá khứ tiếp diễn -> was watching.'
+                }
+            },
+            {
+                id: 'past_perfect',
+                name: '8. Quá khứ hoàn thành',
+                fullName: '8. Thì Quá Khứ Hoàn Thành (Past Perfect)',
+                grade: 'Lớp 9',
+                positive: 'S + had + V3 / V-ed',
+                negative: 'S + had not (hadn\'t) + V3 / V-ed',
+                question: 'Had + S + V3 / V-ed?',
+                usage: 'Diễn tả hành động xảy ra và hoàn thành TRƯỚC một hành động khác trong quá khứ.',
+                signals: ['before', 'after', 'by the time', 'when (trước khi)'],
+                exampleEn: 'By the time we arrived at the station, the train had left.',
+                exampleVi: 'Vào lúc chúng tôi tới nhà ga thì đoàn tàu đã rời đi trước đó rồi.',
+                quiz: {
+                    sentence: 'After she ______ (finish) her homework, she went to bed.',
+                    options: ['finishes', 'finished', 'had finished', 'has finished'],
+                    answer: 2,
+                    explain: 'Hành động làm bài xong xảy ra TRƯỚC hành động đi ngủ trong quá khứ -> had finished.'
+                }
+            },
+            {
+                id: 'used_to_wish',
+                name: '9. Used to & Wish',
+                fullName: '9. Cấu Trúc Used to & Câu Ước Wish (Lớp 9)',
+                grade: 'Lớp 9',
+                positive: 'S + used to + V(nguyên)  |  S + wish + S + V2/ed (were)',
+                negative: 'S + didn\'t use to + V(nguyên)',
+                question: 'Did + S + use to + V(nguyên)?',
+                usage: '"Used to" chỉ thói quen trong quá khứ nay không còn. "Wish" diễn tả điều ước trái với hiện tại.',
+                signals: ['used to (đã từng)', 'I wish... (tôi ước gì...)'],
+                exampleEn: 'I wish I spoke English fluently like a native speaker.',
+                exampleVi: 'Tôi ước gì tôi nói tiếng Anh trôi chảy như người bản xứ.',
+                quiz: {
+                    sentence: 'I wish I ______ (have) enough time to visit all places in Lam Dong.',
+                    options: ['have', 'had', 'will have', 'am having'],
+                    answer: 1,
+                    explain: 'Sau "wish" (ước ở hiện tại) luôn lùi thì về Quá khứ đơn -> had.'
+                }
+            }
+        ];
+
+        // ======================================================
+        // 3. STATE, DAILY PROGRESS TRACKER & STREAK SYSTEM
+        // ======================================================
+        const STORAGE_KEY = 'phongvu_english_state_v1';
+        const ANIME_PRAISES = [
+            'Oa! Bạn đỉnh quá đi mất!',
+            'Chúc mừng bạn! Xuất sắc luôn đó, giữ vững phong độ nha!',
+            'Chính xác tuyệt đối! Bạn giỏi thật sự!',
+            'Quá đỉnh luôn! Chúc mừng bạn tiến gần mục tiêu!',
+            'Tuyệt vời ông mặt trời! Bạn cố lên nữa nha!',
+            'Chuẩn không cần chỉnh! Chúc mừng bạn nhé!'
+        ];
+
+        function getTodayStr() {
+            const d = new Date();
+            const y = d.getFullYear();
+            const m = String(d.getMonth() + 1).padStart(2, '0');
+            const day = String(d.getDate()).padStart(2, '0');
+            return `${y}-${m}-${day}`;
+        }
+
+        function getDateOffsetStr(daysAgo) {
+            const d = new Date();
+            d.setDate(d.getDate() - daysAgo);
+            const y = d.getFullYear();
+            const m = String(d.getMonth() + 1).padStart(2, '0');
+            const day = String(d.getDate()).padStart(2, '0');
+            return `${y}-${m}-${day}`;
+        }
+
+        let state = {
+            theme: 'sunrise',
+            streak: 1,
+            bestStreak: 1,
+            lastVisitDate: '',
+            stars: 0,
+            bestExamScore: 0,
+            masteredIds: [],
+            wordBoxes: {}, // { w1: 1 | 2 | 3 } (1: Chưa thuộc, 2: Đang nhớ, 3: Thuộc lòng)
+            practicedTenses: [],
+            animeVoiceEnabled: true,
+            dailyLog: {} // { 'YYYY-MM-DD': { xp, correct, dictation, gamesPlayed: [], tensesDone } }
+        };
+
+        function ensureTodayLog() {
+            const today = getTodayStr();
+            if (!state.dailyLog || typeof state.dailyLog !== 'object') state.dailyLog = {};
+            if (!state.dailyLog[today]) {
+                state.dailyLog[today] = { xp: 0, correct: 0, dictation: 0, gamesPlayed: [], tensesDone: 0 };
+            }
+            return state.dailyLog[today];
+        }
+
+        function loadState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    state = Object.assign({}, state, parsed);
+                }
+            } catch (e) {
+                // Safe fallback if localStorage is blocked
+            }
+            ensureTodayLog();
+        }
+
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+            } catch (e) {
+                // Ignore storage errors
+            }
+            refreshDashboardUI();
+        }
+
+        function checkDailyStreak() {
+            const today = getTodayStr();
+            const yesterday = getDateOffsetStr(1);
+            if (!state.lastVisitDate) {
+                state.streak = 1;
+                state.bestStreak = 1;
+                state.lastVisitDate = today;
+            } else if (state.lastVisitDate !== today) {
+                if (state.lastVisitDate === yesterday) {
+                    state.streak += 1;
+                } else {
+                    state.streak = 1;
+                }
+                if (state.streak > (state.bestStreak || 1)) {
+                    state.bestStreak = state.streak;
+                }
+                state.lastVisitDate = today;
+            }
+            ensureTodayLog();
+            saveState();
+        }
+
+        function recordActivity(xpEarned = 5, type = 'general', extra = null) {
+            const log = ensureTodayLog();
+            state.stars += xpEarned;
+            log.xp += xpEarned;
+            log.correct += 1;
+
+            if (type === 'dictation') log.dictation += 1;
+            if (type === 'tense') log.tensesDone += 1;
+            if (type === 'game' && extra && !log.gamesPlayed.includes(extra)) {
+                log.gamesPlayed.push(extra);
+            }
+            saveState();
+        }
+
+        // ======================================================
+        // 4. THEME SWITCHER
+        // ======================================================
+        function setTheme(themeName) {
+            state.theme = themeName;
+            document.body.setAttribute('data-theme', themeName);
+            ['sunrise', 'aurora', 'forest', 'warm'].forEach(t => {
+                const btn = document.getElementById(`theme-btn-${t}`);
+                if (!btn) return;
+                if (t === themeName) {
+                    btn.classList.add('border-indigo-600', 'scale-110', 'ring-2', 'ring-indigo-400/50');
+                    btn.classList.remove('border-transparent');
+                } else {
+                    btn.classList.remove('border-indigo-600', 'scale-110', 'ring-2', 'ring-indigo-400/50');
+                    btn.classList.add('border-transparent');
+                }
+            });
+            saveState();
+        }
+
+        // ======================================================
+        // 5. SMART SPEECH ENGINE (ZERO BROKEN VIETNAMESE-IN-ENGLISH!)
+        // ======================================================
+        let availableVoices = [];
+
+        function refreshVoices() {
+            try {
+                if ('speechSynthesis' in window) {
+                    availableVoices = window.speechSynthesis.getVoices() || [];
+                }
+            } catch (e) {
+                availableVoices = [];
+            }
+            updateVoiceStatusBadge();
+        }
+
+        function findVietnameseVoice() {
+            try {
+                const list = ('speechSynthesis' in window ? window.speechSynthesis.getVoices() : []) || availableVoices;
+                if (list.length > 0) availableVoices = list;
+                return availableVoices.find(v => {
+                    const lang = (v.lang || '').toLowerCase();
+                    const name = (v.name || '').toLowerCase();
+                    return lang.startsWith('vi') || name.includes('vietnam') || name.includes('tiếng việt') || name.includes('hoaimy') || name.includes('an') && lang.includes('vn');
+                }) || null;
+            } catch (e) {
+                return null;
+            }
+        }
+
+        function findEnglishVoice() {
+            try {
+                const list = ('speechSynthesis' in window ? window.speechSynthesis.getVoices() : []) || availableVoices;
+                if (list.length > 0) availableVoices = list;
+                return availableVoices.find(v => (v.lang || '').toLowerCase() === 'en-us')
+                    || availableVoices.find(v => (v.lang || '').toLowerCase().startsWith('en'))
+                    || null;
+            } catch (e) {
+                return null;
+            }
+        }
+
+        function updateVoiceStatusBadge() {
+            const chip = document.getElementById('voice-status-chip');
+            if (!chip) return;
+            chip.innerHTML = `<i class="fa-solid fa-cloud-arrow-down text-emerald-500"></i> Giọng đọc Tiếng Việt &amp; Anh Online đã sẵn sàng!`;
+        }
+
+        refreshVoices();
+        if ('speechSynthesis' in window && typeof window.speechSynthesis.onvoiceschanged !== 'undefined') {
+            window.speechSynthesis.onvoiceschanged = refreshVoices;
+        }
+
+        // Cloud Audio Player Fallback (Works 100% even if Windows Offline Voice fails!)
+        let activeCloudAudio = null;
+        function playCloudTTS(text, langCode, playbackRate = 1.0) {
+            try {
+                if (activeCloudAudio) {
+                    activeCloudAudio.pause();
+                    activeCloudAudio = null;
+                }
+                const encoded = encodeURIComponent(text);
+                const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=${langCode}&client=tw-ob&q=${encoded}`;
+                const audio = new Audio(url);
+                audio.playbackRate = playbackRate;
+                activeCloudAudio = audio;
+                audio.play().catch(() => {});
+            } catch (e) {}
+        }
+
+        // Clean English Word Pronunciation (Local + Cloud Fallback)
+        function speakEnglish(text, rate = 1.0) {
+            try {
+                if ('speechSynthesis' in window) {
+                    window.speechSynthesis.cancel();
+                    const enVoice = findEnglishVoice();
+                    if (enVoice) {
+                        setTimeout(() => {
+                            try {
+                                const utter = new SpeechSynthesisUtterance(text);
+                                utter.voice = enVoice;
+                                utter.lang = 'en-US';
+                                utter.rate = rate;
+                                utter.pitch = 1.0;
+                                window.speechSynthesis.speak(utter);
+                            } catch (err) {
+                                playCloudTTS(text, 'en', rate);
+                            }
+                        }, 30);
+                        return;
+                    }
+                }
+            } catch (e) {}
+            playCloudTTS(text, 'en', rate);
+        }
+
+        // Web Audio API Cute Anime Melodies & SFX
+        let sharedAudioCtx = null;
+        // Trigger Cute Anime Reward (Uses Local vi-VN OR Cloud Vietnamese TTS!)
+        function triggerAnimeReward(customText = null, xp = 5, actType = 'general', actExtra = null) {
+            if (xp > 0) recordActivity(xp, actType, actExtra);
+
+            const phrase = customText || ANIME_PRAISES[Math.floor(Math.random() * ANIME_PRAISES.length)];
+
+            // 1. Floating Banner with Cute Chibi Anime SVG Mascot
+            const container = document.getElementById('anime-praise-container');
+            if (container) {
+                container.innerHTML = '';
+                const bubble = document.createElement('div');
+                bubble.className = 'anime-praise-pop px-4 sm:px-5 py-2.5 rounded-full bg-gradient-to-r from-indigo-600 via-violet-600 to-rose-500 text-white shadow-2xl border-2 border-white/90 flex items-center gap-2.5 whitespace-nowrap';
+                bubble.innerHTML = `
+                    <svg class="w-8 h-8 shrink-0" viewBox="0 0 64 64" fill="none">
+                        <circle cx="32" cy="32" r="28" fill="#FFE4E6"/>
+                        <path d="M12 28C12 15 21 8 32 8C43 8 52 15 52 28C48 22 41 19 32 19C23 19 16 22 12 28Z" fill="#4F46E5"/>
+                        <circle cx="23" cy="34" r="3.5" fill="#1E1B4B"/>
+                        <circle cx="41" cy="34" r="3.5" fill="#1E1B4B"/>
+                        <circle cx="24.2" cy="32.8" r="1.2" fill="#FFFFFF"/>
+                        <circle cx="42.2" cy="32.8" r="1.2" fill="#FFFFFF"/>
+                        <ellipse cx="18" cy="39" rx="3.5" ry="2" fill="#FB7185" opacity="0.6"/>
+                        <ellipse cx="46" cy="39" rx="3.5" ry="2" fill="#FB7185" opacity="0.6"/>
+                        <path d="M27 42Q32 47 37 42" stroke="#E11D48" stroke-width="2.6" stroke-linecap="round"/>
+                    </svg>
+                    <span class="font-bold text-xs sm:text-sm">${phrase}</span>
+                    ${xp > 0 ? `<span class="text-[11px] font-extrabold bg-amber-300 text-slate-900 px-2 py-0.5 rounded-full">+${xp} XP</span>` : ''}
+                `;
+                container.appendChild(bubble);
+            }
+
+            // 2. Sparkle burst
+            spawnStarBurst();
+
+            // 3. Audio: Cute chime + Vietnamese Voice (Local vi-VN OR Cloud Vietnamese TTS!)
+            if (state.animeVoiceEnabled) {
+                playCuteChime();
+                const viVoice = findVietnameseVoice();
+                if (viVoice && 'speechSynthesis' in window) {
+                    try {
+                        window.speechSynthesis.cancel();
+                        setTimeout(() => {
+                            try {
+                                const utter = new SpeechSynthesisUtterance(phrase);
+                                utter.voice = viVoice;
+                                utter.lang = viVoice.lang || 'vi-VN';
+                                utter.pitch = 1.32;
+                                utter.rate = 1.06;
+                                window.speechSynthesis.speak(utter);
+                            } catch (err) {
+                                playCloudTTS(phrase, 'vi', 1.12);
+                            }
+                        }, 60);
+                    } catch (e) {
+                        playCloudTTS(phrase, 'vi', 1.12);
+                    }
+                } else {
+                    setTimeout(() => playCloudTTS(phrase, 'vi', 1.12), 160);
+                }
+            }
+        }
+
+        function testCuteReward() {
+            triggerAnimeReward('Bạn cố lên nha! Chúc mừng bạn học giỏi quá đi mất!', 0);
+        }
+
+        function getAudioCtx() {
+            try {
+                if (!sharedAudioCtx) {
+                    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                    if (AudioCtx) sharedAudioCtx = new AudioCtx();
+                }
+                if (sharedAudioCtx && sharedAudioCtx.state === 'suspended') {
+                    sharedAudioCtx.resume().catch(() => {});
+                }
+                return sharedAudioCtx;
+            } catch (e) {
+                return null;
+            }
+        }
+
+        function playToneSequence(notes, type = 'triangle', volume = 0.12) {
+            const ctx = getAudioCtx();
+            if (!ctx) return;
+            const now = ctx.currentTime;
+            notes.forEach(([freq, delay, dur]) => {
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.type = type;
+                osc.frequency.setValueAtTime(freq, now + delay);
+                gain.gain.setValueAtTime(0.001, now + delay);
+                gain.gain.exponentialRampToValueAtTime(volume, now + delay + 0.02);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + delay + dur);
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.start(now + delay);
+                osc.stop(now + delay + dur + 0.02);
+            });
+        }
+
+        function playCuteChime() {
+            // Sparkling Kawaii Anime Success Jingle (C5 - E5 - G5 - C6 - E6)
+            playToneSequence([
+                [523.25, 0.00, 0.16],
+                [659.25, 0.06, 0.16],
+                [783.99, 0.12, 0.18],
+                [1046.50, 0.18, 0.28],
+                [1318.51, 0.24, 0.36]
+            ], 'sine', 0.12);
+        }
+
+        function playWrongSound() {
+            playToneSequence([
+                [260, 0.00, 0.15],
+                [210, 0.11, 0.22]
+            ], 'triangle', 0.09);
+        }
+
+        function playLaserSound() {
+            const ctx = getAudioCtx();
+            if (!ctx) return;
+            const now = ctx.currentTime;
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(920, now);
+            osc.frequency.exponentialRampToValueAtTime(220, now + 0.18);
+            gain.gain.setValueAtTime(0.08, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.19);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now);
+            osc.stop(now + 0.2);
+        }
+
+        function spawnStarBurst() {
+            const icons = ['✨', '🌸', '⭐', '💫', '🎉'];
+            for (let i = 0; i < 10; i++) {
+                const el = document.createElement('div');
+                el.className = 'star-particle text-base sm:text-lg';
+                el.textContent = icons[i % icons.length];
+                el.style.left = '50%';
+                el.style.top = '18%';
+                const angle = (Math.PI * 2 * i) / 10;
+                const dist = 65 + Math.random() * 85;
+                el.style.setProperty('--tx', `${Math.cos(angle) * dist}px`);
+                el.style.setProperty('--ty', `${Math.sin(angle) * dist}px`);
+                document.body.appendChild(el);
+                setTimeout(() => el.remove(), 1050);
+            }
+        }
+
+        function toggleAnimeVoiceSetting() {
+            state.animeVoiceEnabled = !state.animeVoiceEnabled;
+            saveState();
+            updateAnimeToggleUI();
+            if (state.animeVoiceEnabled) {
+                triggerAnimeReward('Đã bật âm thanh khen thưởng rồi nè!', 0);
+            } else {
+                showToast('Đã tắt âm thanh khen thưởng.');
+            }
+        }
+
+        function updateAnimeToggleUI() {
+            const label = document.getElementById('anime-voice-label');
+            if (label) label.textContent = state.animeVoiceEnabled ? 'Bật' : 'Tắt';
+        }
+
+        function showToast(msg) {
+            const box = document.getElementById('toast-container');
+            if (!box) return;
+            const el = document.createElement('div');
+            el.className = 'px-4 py-3 rounded-2xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-xl border border-slate-700 slow-transition';
+            el.textContent = msg;
+            box.appendChild(el);
+            setTimeout(() => {
+                el.style.opacity = '0';
+                setTimeout(() => el.remove(), 450);
+            }, 3000);
+        }
+
+        // ======================================================
+        // 6. TAB NAVIGATION & CENTRAL TIMER CLEANUP
+        // ======================================================
+        let currentTab = 'dashboard';
+        let gameTimer = null;
+        let gameInterval = null;
+        let meteorAnimFrame = null;
+
+        function stopAllActiveGames() {
+            if (gameTimer) { clearTimeout(gameTimer); gameTimer = null; }
+            if (gameInterval) { clearInterval(gameInterval); gameInterval = null; }
+            if (meteorAnimFrame) { cancelAnimationFrame(meteorAnimFrame); meteorAnimFrame = null; }
+        }
+
+        function switchTab(tabId) {
+            stopAllActiveGames();
+            currentTab = tabId;
+            ['dashboard', 'vocab', 'games', 'tenses', 'exam'].forEach(id => {
+                const sec = document.getElementById(`view-${id}`);
+                const btn = document.getElementById(`nav-${id}`);
+                if (!sec || !btn) return;
+                if (id === tabId) {
+                    sec.classList.remove('hidden', 'animate-slow-enter');
+                    void sec.offsetWidth;
+                    sec.classList.add('animate-slow-enter');
+                    btn.className = 'nav-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap slow-transition flex items-center gap-2 pv-accent-btn shadow-md';
+                } else {
+                    sec.classList.add('hidden');
+                    btn.className = 'nav-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap slow-transition flex items-center gap-2 pv-soft hover:border-indigo-400';
+                }
+            });
+
+            if (tabId === 'dashboard') refreshDashboardUI();
+            if (tabId === 'vocab') renderVocabWorkspace();
+            if (tabId === 'games') selectGameMode(activeGameMode);
+            if (tabId === 'tenses') renderTensesModule();
+            if (tabId === 'exam') renderExamStartOrActive();
+        }
+
+        // ======================================================
+        // 7. DASHBOARD: RANK, MISSIONS, 7-DAY CHART & 28-DAY HEATMAP
+        // ======================================================
+        function getRankInfo(xp) {
+            const levels = [
+                { lvl: 1, name: 'Tân Binh Chăm Chỉ', min: 0, max: 100 },
+                { lvl: 2, name: 'Người Yêu Tiếng Anh', min: 100, max: 250 },
+                { lvl: 3, name: 'Chiến Binh Từ Vựng', min: 250, max: 500 },
+                { lvl: 4, name: 'Cao Thủ Ngữ Pháp 9', min: 500, max: 900 },
+                { lvl: 5, name: 'Thủ Khoa Chinh Phục 10', min: 900, max: 1500 }
+            ];
+            for (let i = levels.length - 1; i >= 0; i--) {
+                if (xp >= levels[i].min) return levels[i];
+            }
+            return levels[0];
+        }
+
+        function refreshDashboardUI() {
+            const log = ensureTodayLog();
+            const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+
+            setTxt('header-streak', state.streak);
+            setTxt('header-stars', state.stars);
+            setTxt('dash-streak-big', state.streak);
+            setTxt('dash-best-streak', state.bestStreak || state.streak);
+            setTxt('dash-today-xp', log.xp);
+            setTxt('stat-mastered', state.masteredIds.length);
+            setTxt('stat-today-correct', log.correct);
+            setTxt('stat-tenses', state.practicedTenses.length);
+            setTxt('stat-best-exam', state.bestExamScore || 0);
+
+            // Daily Goal Bar (Goal: 60 XP/day)
+            const goalPct = Math.min(100, Math.round((log.xp / 60) * 100));
+            const todayBar = document.getElementById('dash-today-bar');
+            if (todayBar) todayBar.style.width = `${goalPct}%`;
+            const todayMsg = document.getElementById('dash-today-msg');
+            if (todayMsg) {
+                todayMsg.textContent = log.xp >= 60 ? 'Chúc mừng bạn đã hoàn thành mục tiêu hôm nay! 🎉' : `Còn ${60 - log.xp} XP nữa là hoàn thành mục tiêu hôm nay!`;
+            }
+
+            // Rank & Level Progress
+            const rank = getRankInfo(state.stars);
+            const badge = document.getElementById('user-rank-badge');
+            if (badge) badge.innerHTML = `<i class="fa-solid fa-shield-halved"></i> Cấp ${rank.lvl} • ${rank.name}`;
+            const xpSpan = Math.max(1, rank.max - rank.min);
+            const xpInLvl = Math.min(xpSpan, state.stars - rank.min);
+            const lvlPct = Math.round((xpInLvl / xpSpan) * 100);
+            setTxt('level-xp-text', `${state.stars} / ${rank.max} XP`);
+            const lvlBar = document.getElementById('level-xp-bar');
+            if (lvlBar) lvlBar.style.width = `${lvlPct}%`;
+
+            // Daily Missions List
+            const missions = [
+                { icon: 'fa-headphones', color: 'text-rose-500', title: 'Luyện 3 câu Nghe & Viết / Gõ từ', curr: log.dictation, target: 3 },
+                { icon: 'fa-gamepad', color: 'text-indigo-500', title: 'Trải nghiệm ít nhất 2 trò chơi từ vựng', curr: (log.gamesPlayed || []).length, target: 2 },
+                { icon: 'fa-clock-rotate-left', color: 'text-amber-500', title: 'Thực hành 1 thì ngữ pháp Lớp 6–9', curr: log.tensesDone, target: 1 },
+                { icon: 'fa-fire', color: 'text-emerald-500', title: 'Đạt 60 XP luyện tập trong hôm nay', curr: log.xp, target: 60 }
+            ];
+            const mList = document.getElementById('daily-missions-list');
+            if (mList) {
+                mList.innerHTML = missions.map(m => {
+                    const done = m.curr >= m.target;
+                    const pct = Math.min(100, Math.round((m.curr / m.target) * 100));
+                    return `
+                        <div class="p-3.5 rounded-2xl pv-soft space-y-2 ${done ? 'border-emerald-400/60' : ''}">
+                            <div class="flex items-center justify-between gap-2 text-xs font-bold">
+                                <span class="flex items-center gap-2">
+                                    <i class="fa-solid ${done ? 'fa-circle-check text-emerald-500' : m.icon + ' ' + m.color}"></i>
+                                    <span class="${done ? 'line-through opacity-75' : ''}">${m.title}</span>
+                                </span>
+                                <span class="${done ? 'text-emerald-600' : 'pv-sub'}">${Math.min(m.curr, m.target)}/${m.target}</span>
+                            </div>
+                            <div class="w-full h-2 rounded-full bg-slate-200/80 overflow-hidden">
+                                <div class="h-full rounded-full ${done ? 'bg-emerald-500' : 'bg-indigo-500'} slow-transition" style="width:${pct}%"></div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            // 7-Day Activity Bar Chart
+            const chartEl = document.getElementById('weekly-chart');
+            if (chartEl) {
+                const dayNames = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
+                const days = [];
+                let maxXP = 60;
+                for (let i = 6; i >= 0; i--) {
+                    const key = getDateOffsetStr(i);
+                    const dObj = new Date();
+                    dObj.setDate(dObj.getDate() - i);
+                    const xp = (state.dailyLog[key] && state.dailyLog[key].xp) || 0;
+                    if (xp > maxXP) maxXP = xp;
+                    days.push({ label: dayNames[dObj.getDay()], xp, isToday: i === 0 });
+                }
+                chartEl.innerHTML = days.map(d => {
+                    const hPct = Math.max(8, Math.round((d.xp / maxXP) * 100));
+                    return `
+                        <div class="flex flex-col items-center justify-end h-full gap-1">
+                            <span class="text-[10px] font-bold ${d.isToday ? 'text-indigo-600' : 'pv-sub'}">${d.xp}</span>
+                            <div class="w-full max-w-[34px] rounded-t-xl slow-transition ${d.isToday ? 'bg-gradient-to-t from-indigo-600 to-rose-500' : d.xp > 0 ? 'bg-emerald-500/85' : 'bg-slate-300/60'}" style="height:${hPct}%"></div>
+                            <span class="text-[11px] font-bold ${d.isToday ? 'text-indigo-600' : 'pv-sub'}">${d.label}</span>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            // 28-Day Heatmap
+            const heatEl = document.getElementById('heatmap-grid');
+            if (heatEl) {
+                let html = '';
+                for (let i = 27; i >= 0; i--) {
+                    const key = getDateOffsetStr(i);
+                    const xp = (state.dailyLog[key] && state.dailyLog[key].xp) || 0;
+                    let cls = 'bg-slate-200/80';
+                    if (xp >= 80) cls = 'bg-indigo-600';
+                    else if (xp >= 40) cls = 'bg-emerald-500';
+                    else if (xp > 0) cls = 'bg-emerald-300';
+                    html += `<div class="h-6 rounded-md ${cls} ${i === 0 ? 'ring-2 ring-rose-500' : ''}" title="${key}: ${xp} XP"></div>`;
+                }
+                heatEl.innerHTML = html;
+            }
+        }
+
+        // ======================================================
+        // 8. VOCABULARY STUDIO (3 MEMORIZATION METHODS)
+        // ======================================================
+        let vocabMode = 'dictation'; // 'dictation' | 'boxes' | 'recall'
+        let vocabFilter = 'all';
+        let vocabFilteredList = [...VOCABULARY];
+        let vocabIndex = 0;
+
+        function getCurrentVocab() {
+            if (vocabFilteredList.length === 0) return VOCABULARY[0];
+            if (vocabIndex >= vocabFilteredList.length) vocabIndex = 0;
+            return vocabFilteredList[vocabIndex];
+        }
+
+        function setVocabMode(mode) {
+            vocabMode = mode;
+            renderVocabWorkspace();
+        }
+
+        function setVocabFilter(cat) {
+            vocabFilter = cat;
+            if (cat === 'all') vocabFilteredList = [...VOCABULARY];
+            else if (cat === 'unmastered') {
+                vocabFilteredList = VOCABULARY.filter(w => !state.masteredIds.includes(w.id));
+                if (vocabFilteredList.length === 0) {
+                    showToast('Chúc mừng bạn! Bạn đã thuộc hết tất cả 40 từ rồi!');
+                    vocabFilteredList = [...VOCABULARY];
+                    vocabFilter = 'all';
+                }
+            } else {
+                vocabFilteredList = VOCABULARY.filter(w => w.cat === cat);
+            }
+            vocabIndex = 0;
+            renderVocabWorkspace();
+        }
+
+        function renderVocabWorkspace() {
+            // Highlight sub-mode buttons
+            ['dictation', 'boxes', 'recall'].forEach(m => {
+                const btn = document.getElementById(`vmode-${m}`);
+                if (!btn) return;
+                btn.className = m === vocabMode
+                    ? 'vmode-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold slow-transition flex items-center gap-1.5 pv-accent-btn shadow-sm'
+                    : 'vmode-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold slow-transition flex items-center gap-1.5 pv-soft hover:border-indigo-400';
+            });
+
+            // Highlight filter buttons
+            document.querySelectorAll('.dict-cat-btn').forEach(btn => {
+                btn.className = btn.dataset.cat === vocabFilter
+                    ? 'dict-cat-btn px-3.5 py-1.5 rounded-xl text-xs font-bold slow-transition pv-accent-btn'
+                    : 'dict-cat-btn px-3.5 py-1.5 rounded-xl text-xs font-bold slow-transition pv-soft';
+            });
+
+            const panel = document.getElementById('vocab-main-panel');
+            const w = getCurrentVocab();
+            const isMastered = state.masteredIds.includes(w.id);
+
+            if (vocabMode === 'dictation') {
+                panel.innerHTML = `
+                    <div class="space-y-5">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full bg-indigo-500/15 text-indigo-600 text-xs font-bold">${w.cat === 'common' ? 'Từ phổ biến nhất' : 'Trọng tâm Lớp 9'}</span>
+                            <span class="text-xs font-bold pv-sub">Từ ${vocabIndex + 1} / ${vocabFilteredList.length}</span>
+                        </div>
+
+                        <div class="p-6 rounded-2xl pv-soft text-center space-y-4">
+                            <p class="text-xs font-semibold pv-sub">Bấm nút nghe phát âm tiếng Anh chuẩn, sau đó gõ lại chính tả:</p>
+                            <div class="flex flex-wrap justify-center gap-3">
+                                <button onclick="speakCurrentVocab(1.0)" class="px-5 py-3 rounded-2xl pv-accent-btn font-bold text-sm shadow-md slow-transition flex items-center gap-2">
+                                    <i class="fa-solid fa-volume-high"></i> Nghe chuẩn (1.0x)
+                                </button>
+                                <button onclick="speakCurrentVocab(0.65)" class="px-4 py-3 rounded-2xl pv-card font-bold text-sm slow-transition flex items-center gap-2 hover:border-indigo-400">
+                                    <i class="fa-solid fa-ear-listen text-emerald-500"></i> Nghe chậm (0.65x)
+                                </button>
+                            </div>
+                            <div class="pt-1">
+                                <span class="text-xs pv-sub">Nghĩa tiếng Việt:</span>
+                                <p class="font-display text-2xl font-extrabold mt-0.5">${w.meaning}</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2.5">
+                            <div class="flex flex-col sm:flex-row gap-2.5">
+                                <input type="text" id="dict-input" autocomplete="off" spellcheck="false" placeholder="Gõ từ tiếng Anh bạn nghe được..." class="pv-input flex-1 px-4 py-3.5 rounded-2xl text-base font-bold" onkeydown="if(event.key==='Enter') checkDictation()">
+                                <button onclick="checkDictation()" class="px-6 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md slow-transition">Kiểm tra</button>
+                            </div>
+                            <div id="dict-feedback" class="hidden p-4 rounded-2xl border space-y-1.5"></div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl pv-soft space-y-1.5">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-bold text-indigo-600"><i class="fa-solid fa-quote-left mr-1"></i>Câu ví dụ:</span>
+                                <button onclick="speakCurrentVocabExample()" class="text-xs font-bold text-indigo-600 hover:underline"><i class="fa-solid fa-volume-low"></i> Nghe câu</button>
+                            </div>
+                            <p class="text-sm font-semibold italic">"${w.example}"</p>
+                            <p class="text-xs pv-sub">${w.exampleVi}</p>
+                        </div>
+
+                        <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-200/40">
+                            <div class="flex gap-2">
+                                <button onclick="prevVocabWord()" class="px-4 py-2.5 rounded-xl pv-soft text-xs font-bold hover:border-indigo-400 slow-transition"><i class="fa-solid fa-arrow-left mr-1"></i> Trước</button>
+                                <button onclick="nextVocabWord()" class="px-4 py-2.5 rounded-xl pv-soft text-xs font-bold hover:border-indigo-400 slow-transition">Tiếp <i class="fa-solid fa-arrow-right ml-1"></i></button>
+                            </div>
+                            <button onclick="toggleMasterVocab('${w.id}')" class="px-4 py-2.5 rounded-xl text-xs font-bold slow-transition ${isMastered ? 'bg-emerald-500/15 text-emerald-600 border border-emerald-400' : 'bg-emerald-600 text-white hover:bg-emerald-700'}">
+                                <i class="fa-solid ${isMastered ? 'fa-circle-check' : 'fa-check'} mr-1"></i> ${isMastered ? 'Đã thuộc từ này' : 'Đánh dấu đã thuộc'}
+                            </button>
+                        </div>
+                    </div>
+                `;
+            } else if (vocabMode === 'boxes') {
+                // Spaced Repetition 3 Memory Boxes
+                const box1 = VOCABULARY.filter(x => (state.wordBoxes[x.id] || 1) === 1).length;
+                const box2 = VOCABULARY.filter(x => state.wordBoxes[x.id] === 2).length;
+                const box3 = VOCABULARY.filter(x => state.wordBoxes[x.id] === 3).length;
+                const currBox = state.wordBoxes[w.id] || 1;
+
+                panel.innerHTML = `
+                    <div class="space-y-5">
+                        <div class="grid grid-cols-3 gap-2.5 text-center">
+                            <div class="p-3 rounded-2xl bg-rose-500/10 border border-rose-400/30">
+                                <p class="text-[11px] font-bold text-rose-600">Hộp 1: Cần học</p>
+                                <p class="font-display text-2xl font-extrabold text-rose-600">${box1}</p>
+                            </div>
+                            <div class="p-3 rounded-2xl bg-amber-500/10 border border-amber-400/30">
+                                <p class="text-[11px] font-bold text-amber-600">Hộp 2: Tạm nhớ</p>
+                                <p class="font-display text-2xl font-extrabold text-amber-600">${box2}</p>
+                            </div>
+                            <div class="p-3 rounded-2xl bg-emerald-500/10 border border-emerald-400/30">
+                                <p class="text-[11px] font-bold text-emerald-600">Hộp 3: Thuộc lòng</p>
+                                <p class="font-display text-2xl font-extrabold text-emerald-600">${box3}</p>
+                            </div>
+                        </div>
+
+                        <div class="p-7 rounded-3xl pv-soft text-center space-y-3">
+                            <span class="px-3 py-1 rounded-full bg-indigo-500/15 text-indigo-600 text-xs font-bold">Đang ở Hộp ${currBox}</span>
+                            <h3 class="font-display text-3xl sm:text-4xl font-extrabold">${w.word}</h3>
+                            <p class="text-sm pv-sub font-medium">${w.phonetic}</p>
+                            <button onclick="speakCurrentVocab(0.95)" class="px-4 py-2 rounded-full pv-card text-xs font-bold hover:border-indigo-400 slow-transition">
+                                <i class="fa-solid fa-volume-high text-indigo-500 mr-1"></i> Nghe phát âm
+                            </button>
+                            <div id="box-meaning-reveal" class="hidden pt-3 border-t border-slate-200/40 space-y-1">
+                                <p class="font-display text-xl font-extrabold text-emerald-600">${w.meaning}</p>
+                                <p class="text-xs italic">"${w.example}"</p>
+                                <p class="text-xs pv-sub">${w.exampleVi}</p>
+                            </div>
+                            <div class="pt-2">
+                                <button onclick="document.getElementById('box-meaning-reveal').classList.toggle('hidden')" class="text-xs font-bold text-indigo-600 underline">Hiện / Ẩn nghĩa tiếng Việt</button>
+                            </div>
+                        </div>
+
+                        <p class="text-xs font-bold text-center pv-sub">Đánh giá mức độ ghi nhớ của bạn để phân hộp &amp; sang từ kế tiếp:</p>
+                        <div class="grid grid-cols-3 gap-2.5">
+                            <button onclick="rateWordBox('${w.id}', 1)" class="py-3 px-2 rounded-2xl bg-rose-500 hover:bg-rose-600 text-white text-xs font-bold shadow-sm slow-transition">Chưa nhớ (Hộp 1)</button>
+                            <button onclick="rateWordBox('${w.id}', 2)" class="py-3 px-2 rounded-2xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold shadow-sm slow-transition">Tạm nhớ (Hộp 2)</button>
+                            <button onclick="rateWordBox('${w.id}', 3)" class="py-3 px-2 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm slow-transition">Thuộc lòng (Hộp 3)</button>
+                        </div>
+                    </div>
+                `;
+            } else {
+                // Active Recall: Nhìn Nghĩa Gõ Từ
+                panel.innerHTML = `
+                    <div class="space-y-5 text-center">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full bg-violet-500/15 text-violet-600 text-xs font-bold">Chế độ Gợi Nhớ Chủ Động</span>
+                            <span class="text-xs font-bold pv-sub">Từ ${vocabIndex + 1} / ${vocabFilteredList.length}</span>
+                        </div>
+
+                        <div class="p-7 rounded-3xl pv-soft space-y-3">
+                            <p class="text-xs font-semibold pv-sub">Hãy nhớ lại và gõ từ Tiếng Anh có nghĩa là:</p>
+                            <h3 class="font-display text-2xl sm:text-3xl font-extrabold">${w.meaning}</h3>
+                            <p class="text-xs pv-sub italic">"${w.exampleVi}"</p>
+                            <div class="flex flex-wrap justify-center gap-2 pt-2">
+                                <span class="px-3 py-1 rounded-xl pv-card text-xs font-bold">Gợi ý: bắt đầu bằng "<span class="text-indigo-600 uppercase">${w.word[0]}</span>" (${w.word.length} chữ cái)</span>
+                                <button onclick="speakCurrentVocab(0.85)" class="px-3 py-1 rounded-xl pv-card text-xs font-bold text-rose-500"><i class="fa-solid fa-volume-high mr-1"></i> Nghe gợi ý</button>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-2.5">
+                            <input type="text" id="recall-input" autocomplete="off" spellcheck="false" placeholder="Gõ từ tiếng Anh chính xác..." class="pv-input flex-1 px-4 py-3.5 rounded-2xl text-center text-lg font-extrabold" onkeydown="if(event.key==='Enter') checkRecallTyping()">
+                            <button onclick="checkRecallTyping()" class="px-6 py-3.5 rounded-2xl pv-accent-btn font-bold text-sm shadow-md slow-transition">Kiểm tra</button>
+                        </div>
+                        <div id="recall-feedback" class="hidden p-4 rounded-2xl text-sm font-bold"></div>
+
+                        <div class="flex justify-center gap-3 pt-2">
+                            <button onclick="prevVocabWord()" class="px-4 py-2 rounded-xl pv-soft text-xs font-bold">Từ trước</button>
+                            <button onclick="nextVocabWord()" class="px-4 py-2 rounded-xl pv-soft text-xs font-bold">Từ tiếp theo</button>
+                        </div>
+                    </div>
+                `;
+            }
+
+            renderVocabSidebar();
+        }
+
+        function speakCurrentVocab(rate) { speakEnglish(getCurrentVocab().word, rate); }
+        function speakCurrentVocabExample() { speakEnglish(getCurrentVocab().example, 0.95); }
+        function nextVocabWord() { vocabIndex = (vocabIndex + 1) % vocabFilteredList.length; renderVocabWorkspace(); }
+        function prevVocabWord() { vocabIndex = (vocabIndex - 1 + vocabFilteredList.length) % vocabFilteredList.length; renderVocabWorkspace(); }
+
+        function toggleMasterVocab(id) {
+            const idx = state.masteredIds.indexOf(id);
+            if (idx === -1) {
+                state.masteredIds.push(id);
+                state.wordBoxes[id] = 3;
+                triggerAnimeReward('Chúc mừng bạn đã thuộc thêm một từ mới!', 5, 'dictation');
+            } else {
+                state.masteredIds.splice(idx, 1);
+                state.wordBoxes[id] = 1;
+                showToast('Đã chuyển từ này về danh sách cần ôn.');
+            }
+            saveState();
+            renderVocabWorkspace();
+        }
+
+        function rateWordBox(id, boxNum) {
+            state.wordBoxes[id] = boxNum;
+            if (boxNum === 3) {
+                if (!state.masteredIds.includes(id)) state.masteredIds.push(id);
+                triggerAnimeReward('Chúc mừng bạn đã cho vào Hộp Thuộc Lòng! Siêu đỉnh!', 5, 'dictation');
+            } else {
+                state.masteredIds = state.masteredIds.filter(x => x !== id);
+                showToast(boxNum === 2 ? 'Đã xếp vào Hộp 2: Tạm nhớ.' : 'Đã xếp vào Hộp 1 để ôn lại kỹ hơn.');
+            }
+            saveState();
+            nextVocabWord();
+        }
+
+        function checkDictation() {
+            const w = getCurrentVocab();
+            const input = document.getElementById('dict-input');
+            const fb = document.getElementById('dict-feedback');
+            if (!input || !fb) return;
+            const userWord = input.value.trim().toLowerCase();
+            if (!userWord) { showToast('Bạn hãy nghe và gõ từ trước nhé!'); return; }
+            fb.classList.remove('hidden');
+
+            if (userWord === w.word.toLowerCase()) {
+                if (!state.masteredIds.includes(w.id)) state.masteredIds.push(w.id);
+                state.wordBoxes[w.id] = 3;
+                fb.className = 'p-4 rounded-2xl border border-emerald-400 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 space-y-1';
+                fb.innerHTML = `<p class="font-extrabold text-sm"><i class="fa-solid fa-circle-check mr-1"></i>Chúc mừng bạn! Chính xác tuyệt đối!</p><p class="text-xs">Từ chuẩn: <strong>${w.word}</strong> ${w.phonetic}</p>`;
+                triggerAnimeReward(null, 8, 'dictation');
+                renderVocabSidebar();
+            } else {
+                playWrongSound();
+                let diff = '';
+                const target = w.word.toLowerCase();
+                for (let i = 0; i < Math.max(userWord.length, target.length); i++) {
+                    const u = userWord[i] || '';
+                    const t = target[i] || '';
+                    if (u === t) diff += `<span class="px-1.5 py-0.5 mx-0.5 rounded bg-emerald-500/20 text-emerald-700 font-bold">${u}</span>`;
+                    else if (u) diff += `<span class="px-1.5 py-0.5 mx-0.5 rounded bg-rose-500/20 text-rose-600 line-through font-bold">${u}</span>`;
+                }
+                fb.className = 'p-4 rounded-2xl border border-rose-400 bg-rose-500/10 space-y-1.5';
+                fb.innerHTML = `<p class="font-extrabold text-sm text-rose-600">Gần đúng rồi! So sánh từng chữ:</p><div class="text-sm">${diff}</div><p class="text-xs">Đáp án chuẩn: <strong class="text-base">${w.word}</strong> ${w.phonetic}</p>`;
+                speakEnglish(w.word, 0.75);
+            }
+        }
+
+        function checkRecallTyping() {
+            const w = getCurrentVocab();
+            const input = document.getElementById('recall-input');
+            const fb = document.getElementById('recall-feedback');
+            if (!input || !fb) return;
+            const val = input.value.trim().toLowerCase();
+            if (!val) return;
+            fb.classList.remove('hidden');
+            if (val === w.word.toLowerCase()) {
+                if (!state.masteredIds.includes(w.id)) state.masteredIds.push(w.id);
+                state.wordBoxes[w.id] = 3;
+                fb.className = 'p-4 rounded-2xl bg-emerald-500/15 border border-emerald-400 text-emerald-700 text-sm font-bold';
+                fb.textContent = `Chuẩn xác! "${w.word}" ${w.phonetic}`;
+                speakEnglish(w.word, 1.0);
+                triggerAnimeReward('Chúc mừng bạn! Nhớ mặt chữ siêu đỉnh luôn!', 8, 'dictation');
+                gameTimer = setTimeout(nextVocabWord, 1300);
+            } else {
+                playWrongSound();
+                fb.className = 'p-4 rounded-2xl bg-rose-500/15 border border-rose-400 text-rose-600 text-sm font-bold';
+                fb.textContent = `Chưa đúng rồi! Đáp án là "${w.word}". Hãy thử gõ lại nhé!`;
+            }
+        }
+
+        function renderVocabSidebar() {
+            const listEl = document.getElementById('vocab-list-sidebar');
+            const countEl = document.getElementById('sidebar-word-count');
+            if (countEl) countEl.textContent = vocabFilteredList.length;
+            if (!listEl) return;
+            listEl.innerHTML = '';
+            vocabFilteredList.forEach((item, idx) => {
+                const isCurr = idx === vocabIndex;
+                const isMastered = state.masteredIds.includes(item.id);
+                const row = document.createElement('div');
+                row.onclick = () => { vocabIndex = idx; renderVocabWorkspace(); };
+                row.className = `p-3 rounded-2xl cursor-pointer slow-transition flex items-center justify-between border ${isCurr ? 'bg-indigo-500/15 border-indigo-500' : 'pv-soft hover:border-indigo-400'}`;
+                row.innerHTML = `
+                    <div>
+                        <p class="text-sm font-extrabold flex items-center gap-2">
+                            <span>${item.word}</span>
+                            ${isMastered ? '<i class="fa-solid fa-circle-check text-emerald-500 text-xs"></i>' : ''}
+                        </p>
+                        <p class="text-xs pv-sub">${item.meaning}</p>
+                    </div>
+                    <button onclick="event.stopPropagation(); speakEnglish('${item.word}', 1.0)" class="w-8 h-8 rounded-full pv-card flex items-center justify-center hover:text-indigo-500">
+                        <i class="fa-solid fa-volume-high text-xs"></i>
+                    </button>
+                `;
+                listEl.appendChild(row);
+            });
+        }
+
+        // ======================================================
+        // 9. NINE FUN & ENGAGING VOCABULARY GAMES
+        // ======================================================
+        let activeGameMode = 1;
+
+        function getRandomWords(n) {
+            return [...VOCABULARY].sort(() => Math.random() - 0.5).slice(0, n);
+        }
+
+        function selectGameMode(num) {
+            stopAllActiveGames();
+            activeGameMode = num;
+            for (let i = 1; i <= 9; i++) {
+                const btn = document.getElementById(`gmode-btn-${i}`);
+                if (!btn) continue;
+                btn.className = i === num
+                    ? 'gmode-btn p-2.5 rounded-2xl text-left slow-transition border-2 border-indigo-500 bg-indigo-500/15 shadow-sm'
+                    : 'gmode-btn p-2.5 rounded-2xl text-left slow-transition pv-soft hover:border-indigo-400';
+            }
+
+            const arena = document.getElementById('game-arena');
+            if (arena) {
+                arena.classList.remove('animate-slow-enter');
+                void arena.offsetWidth;
+                arena.classList.add('animate-slow-enter');
+            }
+
+            if (num === 1) initGame1_Flashcard();
+            if (num === 2) initGame2_SpeedQuiz();
+            if (num === 3) initGame3_MeteorRain();
+            if (num === 4) initGame4_MemoryCards();
+            if (num === 5) initGame5_WordRescue();
+            if (num === 6) initGame6_BubblePop();
+            if (num === 7) initGame7_ScrambleTiles();
+            if (num === 8) initGame8_ContextCloze();
+            if (num === 9) initGame9_TrueFalse();
+        }
+
+        // ------------------------------------------------------
+        // GAME 1: 3D FLASHCARD FLIP
+        // ------------------------------------------------------
+        let g1Idx = 0;
+        let g1Flipped = false;
+
+        function initGame1_Flashcard() {
+            const w = VOCABULARY[g1Idx];
+            document.getElementById('game-arena').innerHTML = `
+                <div class="max-w-lg mx-auto w-full text-center space-y-5">
+                    <div class="flex items-center justify-between text-xs font-bold">
+                        <span class="px-3 py-1 rounded-full bg-indigo-500/15 text-indigo-600">Game 1: Lật Thẻ Ghi Nhớ 3D</span>
+                        <span class="pv-sub">Thẻ ${g1Idx + 1} / ${VOCABULARY.length}</span>
+                    </div>
+
+                    <div class="perspective-1200 cursor-pointer" onclick="flipG1()">
+                        <div id="g1-inner" class="card-3d-inner relative w-full h-72 ${g1Flipped ? 'is-flipped' : ''}">
+                            <div class="card-face absolute inset-0 rounded-3xl pv-soft p-6 flex flex-col items-center justify-center shadow-md">
+                                <span class="text-xs font-bold text-indigo-500 mb-2">${w.cat === 'common' ? 'Từ phổ biến' : 'Trọng tâm Lớp 9'}</span>
+                                <h3 class="font-display text-3xl sm:text-4xl font-extrabold">${w.word}</h3>
+                                <p class="text-sm pv-sub mt-2">${w.phonetic}</p>
+                                <button onclick="event.stopPropagation(); speakEnglish('${w.word}', 0.95)" class="mt-5 px-4 py-2 rounded-full pv-card text-xs font-bold text-indigo-600 hover:border-indigo-400">
+                                    <i class="fa-solid fa-volume-high mr-1"></i> Nghe phát âm
+                                </button>
+                                <span class="text-[11px] pv-sub mt-4">Chạm vào thẻ để lật xem nghĩa tiếng Việt</span>
+                            </div>
+                            <div class="card-face card-back absolute inset-0 rounded-3xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white p-6 flex flex-col items-center justify-center shadow-lg">
+                                <span class="text-xs uppercase tracking-wider opacity-80 mb-1">Nghĩa tiếng Việt</span>
+                                <h3 class="font-display text-2xl sm:text-3xl font-extrabold">${w.meaning}</h3>
+                                <p class="text-xs sm:text-sm italic opacity-95 mt-4 max-w-sm">"${w.example}"</p>
+                                <p class="text-xs opacity-80 mt-1">${w.exampleVi}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-center gap-3">
+                        <button onclick="g1Step(-1)" class="px-4 py-2.5 rounded-xl pv-soft text-xs font-bold"><i class="fa-solid fa-arrow-left mr-1"></i> Trước</button>
+                        <button onclick="g1Step(1, false)" class="px-4 py-2.5 rounded-xl bg-rose-500/15 text-rose-600 border border-rose-400/30 text-xs font-bold">Chưa nhớ lắm</button>
+                        <button onclick="g1Step(1, true)" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-md">Đã thuộc &amp; Tiếp <i class="fa-solid fa-check ml-1"></i></button>
+                    </div>
+                </div>
+            `;
+        }
+
+        function flipG1() {
+            g1Flipped = !g1Flipped;
+            const el = document.getElementById('g1-inner');
+            if (el) el.classList.toggle('is-flipped', g1Flipped);
+        }
+
+        function g1Step(delta, mastered = false) {
+            if (mastered) {
+                const w = VOCABULARY[g1Idx];
+                if (!state.masteredIds.includes(w.id)) state.masteredIds.push(w.id);
+                state.wordBoxes[w.id] = 3;
+                triggerAnimeReward('Chúc mừng bạn nhớ thêm một từ rồi nè!', 5, 'game', 'g1');
+            }
+            g1Idx = (g1Idx + delta + VOCABULARY.length) % VOCABULARY.length;
+            g1Flipped = false;
+            initGame1_Flashcard();
+        }
+
+        // ------------------------------------------------------
+        // GAME 2: SPEED QUIZ BLITZ (60s + 3 HEARTS + COMBO + 3 MODES)
+        // ------------------------------------------------------
+        let g2Dir = 'en2vi';
+        let g2Time = 60;
+        let g2Hearts = 3;
+        let g2Score = 0;
+        let g2Combo = 0;
+        let g2Locked = false;
+        let g2Started = false;
+
+        function initGame2_SpeedQuiz() {
+            stopAllActiveGames();
+            g2Started = false;
+            g2Time = 60;
+            g2Hearts = 3;
+            g2Score = 0;
+            g2Combo = 0;
+            renderGame2Lobby();
+        }
+
+        function renderGame2Lobby() {
+            document.getElementById('game-arena').innerHTML = `
+                <div class="max-w-lg mx-auto text-center space-y-5">
+                    <div class="w-16 h-16 mx-auto rounded-3xl bg-emerald-500/15 text-emerald-600 flex items-center justify-center text-3xl">
+                        <i class="fa-solid fa-stopwatch"></i>
+                    </div>
+                    <h3 class="font-display text-2xl font-extrabold">Game 2: Đua Tốc Độ Trắc Nghiệm 60s</h3>
+                    <p class="text-sm pv-sub">Trả lời đúng liên tiếp để nhân combo điểm (x2, x3)! Bạn có <strong>3 trái tim ❤️❤️❤️</strong> và <strong>60 giây</strong>.</p>
+                    <div class="flex flex-wrap justify-center gap-2">
+                        <button onclick="g2Dir='en2vi'; renderGame2Lobby()" class="px-4 py-2 rounded-xl text-xs font-bold ${g2Dir==='en2vi' ? 'pv-accent-btn' : 'pv-soft'}">Anh → Việt</button>
+                        <button onclick="g2Dir='vi2en'; renderGame2Lobby()" class="px-4 py-2 rounded-xl text-xs font-bold ${g2Dir==='vi2en' ? 'pv-accent-btn' : 'pv-soft'}">Việt → Anh</button>
+                        <button onclick="g2Dir='audio'; renderGame2Lobby()" class="px-4 py-2 rounded-xl text-xs font-bold ${g2Dir==='audio' ? 'pv-accent-btn' : 'pv-soft'}">Nghe → Chọn từ</button>
+                    </div>
+                    <button onclick="startGame2()" class="px-7 py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow-lg slow-transition">
+                        <i class="fa-solid fa-play mr-1.5"></i> Bắt Đầu Đua Ngay!
+                    </button>
+                </div>
+            `;
+        }
+
+        function startGame2() {
+            stopAllActiveGames();
+            g2Started = true;
+            g2Time = 60;
+            g2Hearts = 3;
+            g2Score = 0;
+            g2Combo = 0;
+            nextGame2Question();
+            gameInterval = setInterval(() => {
+                g2Time--;
+                const tEl = document.getElementById('g2-timer');
+                if (tEl) tEl.textContent = `${g2Time}s`;
+                if (g2Time <= 0) finishGame2('Hết giờ 60 giây rồi!');
+            }, 1000);
+        }
+
+        function nextGame2Question() {
+            g2Locked = false;
+            const pool = getRandomWords(4);
+            const target = pool[0];
+            const opts = [...pool].sort(() => Math.random() - 0.5);
+
+            let prompt = '';
+            if (g2Dir === 'en2vi') {
+                prompt = `<h3 class="font-display text-3xl font-extrabold">${target.word}</h3><p class="text-xs pv-sub mt-1">${target.phonetic}</p>`;
+            } else if (g2Dir === 'vi2en') {
+                prompt = `<h3 class="font-display text-2xl font-extrabold">${target.meaning}</h3>`;
+            } else {
+                prompt = `<button onclick="speakEnglish('${target.word}', 0.95)" class="px-5 py-3 rounded-2xl pv-accent-btn font-bold text-sm"><i class="fa-solid fa-volume-high mr-1.5"></i> Bấm nghe lại từ</button>`;
+            }
+
+            document.getElementById('game-arena').innerHTML = `
+                <div class="max-w-xl mx-auto w-full space-y-5 text-center">
+                    <div class="flex items-center justify-between p-3 rounded-2xl pv-soft text-xs font-extrabold">
+                        <span class="text-rose-500 text-sm">${'❤️'.repeat(g2Hearts)}${'🖤'.repeat(3 - g2Hearts)}</span>
+                        <span class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-600">Combo: x${Math.min(3, 1 + Math.floor(g2Combo / 3))} (${g2Combo}🔥)</span>
+                        <span class="text-indigo-600">Điểm: ${g2Score}</span>
+                        <span id="g2-timer" class="px-2.5 py-1 rounded-lg bg-slate-900 text-white">${g2Time}s</span>
+                    </div>
+
+                    <div class="p-6 rounded-3xl pv-soft">${prompt}</div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        ${opts.map((o, idx) => `
+                            <button onclick="answerGame2(this, '${o.id}', '${target.id}')" class="p-4 rounded-2xl pv-card hover:border-indigo-500 text-sm font-bold text-left flex items-center gap-3 slow-transition">
+                                <span class="w-7 h-7 rounded-lg pv-soft text-xs font-extrabold flex items-center justify-center shrink-0">${['A','B','C','D'][idx]}</span>
+                                <span>${g2Dir === 'en2vi' ? o.meaning : o.word}</span>
+                            </button>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+            if (g2Dir !== 'vi2en') speakEnglish(target.word, 1.0);
+        }
+
+        function answerGame2(btn, chosenId, targetId) {
+            if (g2Locked) return;
+            g2Locked = true;
+            if (chosenId === targetId) {
+                g2Combo++;
+                const mult = Math.min(3, 1 + Math.floor(g2Combo / 3));
+                g2Score += 10 * mult;
+                btn.className = 'p-4 rounded-2xl bg-emerald-600 text-white text-sm font-bold text-left flex items-center gap-3 slow-transition';
+                triggerAnimeReward(g2Combo >= 3 ? `Chúc mừng bạn! Combo ${g2Combo} siêu cháy luôn!` : null, 5, 'game', 'g2');
+                gameTimer = setTimeout(nextGame2Question, 650);
+            } else {
+                playWrongSound();
+                g2Combo = 0;
+                g2Hearts--;
+                btn.className = 'p-4 rounded-2xl bg-rose-500 text-white text-sm font-bold text-left flex items-center gap-3 animate-shake';
+                if (g2Hearts <= 0) {
+                    gameTimer = setTimeout(() => finishGame2('Hết tim rồi! Cố gắng lượt sau nhé!'), 500);
+                } else {
+                    gameTimer = setTimeout(nextGame2Question, 800);
+                }
+            }
+        }
+
+        function finishGame2(reason) {
+            stopAllActiveGames();
+            document.getElementById('game-arena').innerHTML = `
+                <div class="max-w-md mx-auto text-center space-y-5">
+                    <div class="text-5xl">🏆</div>
+                    <h3 class="font-display text-2xl font-extrabold">${reason}</h3>
+                    <p class="text-sm pv-sub">Chúc mừng bạn! Tổng điểm vòng đua 60s của bạn:</p>
+                    <p class="font-display text-5xl font-extrabold text-indigo-600">${g2Score} điểm</p>
+                    <button onclick="startGame2()" class="px-6 py-3 rounded-2xl pv-accent-btn font-bold text-sm shadow-md">Chơi Lại Lượt Mới</button>
+                </div>
+            `;
+        }
+
+        // ------------------------------------------------------
+        // GAME 3: FALLING METEORS ARCADE (MƯA SAO BĂNG TỪ VỰNG!)
+        // ------------------------------------------------------
+        let g3Running = false;
+        let g3Score = 0;
+        let g3Lives = 3;
+        let g3Meteors = [];
+        let g3LastSpawn = 0;
+        let g3LastTime = 0;
+
+        function initGame3_MeteorRain() {
+            stopAllActiveGames();
+            g3Running = false;
+            document.getElementById('game-arena').innerHTML = `
+                <div class="max-w-lg mx-auto text-center space-y-5">
+                    <div class="w-16 h-16 mx-auto rounded-3xl bg-violet-500/15 text-violet-600 flex items-center justify-center text-3xl">
+                        <i class="fa-solid fa-meteor"></i>
+                    </div>
+                    <h3 class="font-display text-2xl font-extrabold">Game 3: Mưa Sao Băng Từ Vựng</h3>
+                    <p class="text-sm pv-sub">Các thiên thạch mang nghĩa tiếng Việt đang rơi xuống! Hãy <strong>bấm chọn đúng từ tiếng Anh</strong> (hoặc gõ thẳng từ đó) để bắn tia laser phá hủy thiên thạch trước khi chạm lá chắn!</p>
+                    <button onclick="startGame3_Meteors()" class="px-7 py-3.5 rounded-2xl bg-gradient-to-r from-violet-600 to-indigo-600 text-white font-extrabold text-sm shadow-lg slow-transition">
+                        <i class="fa-solid fa-rocket mr-1.5"></i> Khởi Động Lá Chắn Laser
+                    </button>
+                </div>
+            `;
+        }
+
+        function startGame3_Meteors() {
+            stopAllActiveGames();
+            g3Running = true;
+            g3Score = 0;
+            g3Lives = 3;
+            g3Meteors = [];
+            g3LastSpawn = 0;
+            g3LastTime = performance.now();
+
+            document.getElementById('game-arena').innerHTML = `
+                <div class="w-full space-y-4">
+                    <div class="flex items-center justify-between text-xs font-extrabold">
+                        <span class="px-3 py-1 rounded-full bg-violet-500/15 text-violet-600">Game 3: Mưa Sao Băng</span>
+                        <span id="g3-lives" class="text-rose-500 text-sm">❤️❤️❤️</span>
+                        <span id="g3-score" class="text-indigo-600 text-sm">Điểm: 0</span>
+                        <button onclick="initGame3_MeteorRain()" class="px-3 py-1 rounded-xl pv-soft">Dừng</button>
+                    </div>
+
+                    <!-- Starry Sky Arena -->
+                    <div id="g3-sky" class="meteor-sky w-full h-72 sm:h-80 rounded-3xl border-2 border-indigo-400/40 shadow-inner">
+                        <div class="absolute bottom-0 inset-x-0 h-2 bg-gradient-to-r from-cyan-400 via-indigo-400 to-rose-400 opacity-80"></div>
+                    </div>
+
+                    <!-- Quick Tap Answer Buttons (Super fun on Mobile & PC) + Typing input -->
+                    <div class="space-y-2.5">
+                        <div id="g3-quick-btns" class="grid grid-cols-2 sm:grid-cols-4 gap-2"></div>
+                        <div class="flex gap-2">
+                            <input type="text" id="g3-laser-input" autocomplete="off" spellcheck="false" placeholder="Hoặc gõ nhanh từ tiếng Anh rồi nhấn Enter để bắn laser..." class="pv-input flex-1 px-4 py-2.5 rounded-2xl text-sm font-bold" onkeydown="if(event.key==='Enter') fireG3TypedLaser()">
+                            <button onclick="fireG3TypedLaser()" class="px-4 py-2.5 rounded-2xl bg-violet-600 text-white text-xs font-bold">Bắn ⚡</button>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            spawnG3Meteor();
+            meteorAnimFrame = requestAnimationFrame(loopG3Meteors);
+        }
+
+        function spawnG3Meteor() {
+            const activeIds = g3Meteors.map(m => m.wordObj.id);
+            const candidates = VOCABULARY.filter(w => !activeIds.includes(w.id));
+            const wordObj = candidates[Math.floor(Math.random() * candidates.length)] || VOCABULARY[0];
+            const meteor = {
+                uid: Date.now() + Math.random(),
+                wordObj,
+                x: 16 + Math.random() * 68,
+                y: 4,
+                speed: 8 + Math.min(9, g3Score * 0.08) // % per second
+            };
+            g3Meteors.push(meteor);
+            renderG3QuickButtons();
+        }
+
+        function renderG3QuickButtons() {
+            const box = document.getElementById('g3-quick-btns');
+            if (!box || g3Meteors.length === 0) return;
+            // Always include the lowest (most urgent) meteor's word + 3 distractors
+            const sorted = [...g3Meteors].sort((a, b) => b.y - a.y);
+            const urgent = sorted[0].wordObj;
+            const distractors = VOCABULARY.filter(w => w.id !== urgent.id).sort(() => Math.random() - 0.5).slice(0, 3);
+            const choices = [urgent, ...distractors].sort(() => Math.random() - 0.5);
+
+            box.innerHTML = choices.map(c => `
+                <button onclick="fireG3LaserWord('${c.word}')" class="py-3 px-3 rounded-2xl pv-soft hover:bg-indigo-600 hover:text-white font-extrabold text-xs sm:text-sm slow-transition border border-indigo-400/40">
+                    <i class="fa-solid fa-crosshairs mr-1 opacity-70"></i>${c.word}
+                </button>
+            `).join('');
+        }
+
+        function fireG3TypedLaser() {
+            const inp = document.getElementById('g3-laser-input');
+            if (!inp) return;
+            const val = inp.value.trim().toLowerCase();
+            inp.value = '';
+            if (val) fireG3LaserWord(val);
+        }
+
+        function fireG3LaserWord(wordAttempt) {
+            if (!g3Running) return;
+            const idx = g3Meteors.findIndex(m => m.wordObj.word.toLowerCase() === wordAttempt.toLowerCase());
+            if (idx !== -1) {
+                const hit = g3Meteors.splice(idx, 1)[0];
+                g3Score += 15;
+                playLaserSound();
+                speakEnglish(hit.wordObj.word, 1.05);
+                const sEl = document.getElementById('g3-score');
+                if (sEl) sEl.textContent = `Điểm: ${g3Score}`;
+                triggerAnimeReward(`Chúc mừng bạn bắn trúng "${hit.wordObj.word}"! Quá đỉnh!`, 6, 'game', 'g3');
+                if (g3Meteors.length === 0) spawnG3Meteor();
+                else renderG3QuickButtons();
+            } else {
+                playWrongSound();
+                showToast('Bắn hụt rồi! Ngắm đúng nghĩa trên thiên thạch nhé!');
+            }
+        }
+
+        function loopG3Meteors(ts) {
+            if (!g3Running) return;
+            const dt = Math.min(0.1, (ts - g3LastTime) / 1000);
+            g3LastTime = ts;
+
+            g3LastSpawn += dt;
+            if (g3LastSpawn > 4.2 && g3Meteors.length < 3) {
+                g3LastSpawn = 0;
+                spawnG3Meteor();
+            }
+
+            let missed = false;
+            g3Meteors.forEach(m => { m.y += m.speed * dt; });
+
+            for (let i = g3Meteors.length - 1; i >= 0; i--) {
+                if (g3Meteors[i].y >= 88) {
+                    const lost = g3Meteors.splice(i, 1)[0];
+                    g3Lives--;
+                    missed = true;
+                    playWrongSound();
+                    showToast(`Thiên thạch chạm lá chắn! Đáp án: ${lost.wordObj.word}`);
+                }
+            }
+
+            const lEl = document.getElementById('g3-lives');
+            if (lEl) lEl.textContent = '❤️'.repeat(Math.max(0, g3Lives)) + '🖤'.repeat(Math.max(0, 3 - g3Lives));
+
+            if (g3Lives <= 0) {
+                g3Running = false;
+                stopAllActiveGames();
+                document.getElementById('game-arena').innerHTML = `
+                    <div class="max-w-md mx-auto text-center space-y-5">
+                        <div class="text-5xl">🚀</div>
+                        <h3 class="font-display text-2xl font-extrabold">Chúc mừng bạn hoàn thành trận Mưa Sao Băng!</h3>
+                        <p class="font-display text-4xl font-extrabold text-violet-600">${g3Score} điểm</p>
+                        <button onclick="startGame3_Meteors()" class="px-6 py-3 rounded-2xl pv-accent-btn font-bold text-sm">Chơi Lại Ngay</button>
+                    </div>
+                `;
+                return;
+            }
+
+            if (missed) {
+                if (g3Meteors.length === 0) spawnG3Meteor();
+                else renderG3QuickButtons();
+            }
+
+            // Render meteor DOM nodes
+            const sky = document.getElementById('g3-sky');
+            if (sky) {
+                sky.innerHTML = '<div class="absolute bottom-0 inset-x-0 h-2 bg-gradient-to-r from-cyan-400 via-indigo-400 to-rose-400 opacity-80"></div>' +
+                    g3Meteors.map(m => `
+                        <div class="meteor-item px-3.5 py-2 rounded-2xl bg-gradient-to-r from-rose-500 to-amber-500 text-white shadow-lg border border-white/60 text-xs sm:text-sm font-extrabold whitespace-nowrap" style="left:${m.x}%; top:${m.y}%;">
+                            ☄️ ${m.wordObj.meaning}
+                        </div>
+                    `).join('');
+            }
+
+            meteorAnimFrame = requestAnimationFrame(loopG3Meteors);
+        }
+
+        // ------------------------------------------------------
+        // GAME 4: MEMORY FLIP CARDS 4x3 (12 CARDS)
+        // ------------------------------------------------------
+        let g4Cards = [];
+        let g4FlippedIndices = [];
+        let g4MatchedPairs = 0;
+        let g4Moves = 0;
+        let g4Busy = false;
+
+        function initGame4_MemoryCards() {
+            stopAllActiveGames();
+            const chosen = getRandomWords(6);
+            const deck = [];
+            chosen.forEach(w => {
+                deck.push({ pairId: w.id, type: 'en', text: w.word, matched: false, flipped: false });
+                deck.push({ pairId: w.id, type: 'vi', text: w.meaning, matched: false, flipped: false });
+            });
+            g4Cards = deck.sort(() => Math.random() - 0.5);
+            g4FlippedIndices = [];
+            g4MatchedPairs = 0;
+            g4Moves = 0;
+            g4Busy = false;
+            renderGame4Board();
+        }
+
+        function renderGame4Board() {
+            document.getElementById('game-arena').innerHTML = `
+                <div class="max-w-2xl mx-auto w-full space-y-5">
+                    <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-extrabold">
+                        <span class="px-3 py-1 rounded-full bg-rose-500/15 text-rose-600">Game 4: Lật Bài Trí Nhớ 4x3</span>
+                        <span class="pv-sub">Đã khớp: ${g4MatchedPairs}/6 cặp • Lượt lật: ${g4Moves}</span>
+                        <button onclick="initGame4_MemoryCards()" class="px-3 py-1 rounded-xl pv-soft">Xáo lại</button>
+                    </div>
+
+                    <div class="grid grid-cols-3 sm:grid-cols-4 gap-2.5 sm:gap-3">
+                        ${g4Cards.map((c, idx) => `
+                            <div onclick="flipG4Card(${idx})" class="perspective-1200 h-24 sm:h-28 cursor-pointer">
+                                <div class="card-3d-inner relative w-full h-full ${c.flipped || c.matched ? 'is-flipped' : ''}">
+                                    <div class="card-face absolute inset-0 rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center shadow-md border-2 border-white/20 hover:scale-[1.02] slow-transition">
+                                        <i class="fa-solid fa-star text-amber-300 text-xl"></i>
+                                    </div>
+                                    <div class="card-face card-back absolute inset-0 rounded-2xl p-2 flex items-center justify-center text-center font-bold text-xs sm:text-sm shadow-sm border-2 ${c.matched ? 'bg-emerald-500 text-white border-emerald-400' : c.type === 'en' ? 'bg-white text-indigo-700 border-indigo-400' : 'bg-amber-50 text-slate-900 border-amber-400'}">
+                                        <span>${c.text}</span>
+                                    </div>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+        }
+
+        function flipG4Card(idx) {
+            if (g4Busy) return;
+            const c = g4Cards[idx];
+            if (!c || c.flipped || c.matched) return;
+
+            c.flipped = true;
+            if (c.type === 'en') speakEnglish(c.text, 1.0);
+            g4FlippedIndices.push(idx);
+            renderGame4Board();
+
+            if (g4FlippedIndices.length === 2) {
+                g4Busy = true;
+                g4Moves++;
+                const [i1, i2] = g4FlippedIndices;
+                const c1 = g4Cards[i1], c2 = g4Cards[i2];
+                if (c1.pairId === c2.pairId && c1.type !== c2.type) {
+                    c1.matched = true;
+                    c2.matched = true;
+                    g4MatchedPairs++;
+                    g4FlippedIndices = [];
+                    g4Busy = false;
+                    playCuteChime();
+                    renderGame4Board();
+                    if (g4MatchedPairs === 6) {
+                        triggerAnimeReward(`Chúc mừng bạn! Hoàn thành 12 thẻ chỉ trong ${g4Moves} lượt!`, 15, 'game', 'g4');
+                        gameTimer = setTimeout(initGame4_MemoryCards, 2200);
+                    }
+                } else {
+                    gameTimer = setTimeout(() => {
+                        c1.flipped = false;
+                        c2.flipped = false;
+                        g4FlippedIndices = [];
+                        g4Busy = false;
+                        renderGame4Board();
+                    }, 850);
+                }
+            }
+        }
+
+        // ------------------------------------------------------
+        // GAME 5: WORD RESCUE / HANGMAN (ĐIỀN CHỮ CÁI KHUYẾT)
+        // ------------------------------------------------------
+        let g5Word = null;
+        let g5Guessed = [];
+        let g5Lives = 6;
+
+        function initGame5_WordRescue() {
+            stopAllActiveGames();
+            g5Word = getRandomWords(1)[0];
+            g5Lives = 6;
+            const w = g5Word.word.toLowerCase();
+            g5Guessed = [w[0]];
+            renderGame5Board();
+            speakEnglish(g5Word.word, 0.9);
+        }
+
+        function renderGame5Board() {
+            const w = g5Word.word.toLowerCase();
+            const letters = 'abcdefghijklmnopqrstuvwxyz'.split('');
+
+            document.getElementById('game-arena').innerHTML = `
+                <div class="max-w-xl mx-auto w-full space-y-5 text-center">
+                    <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-extrabold">
+                        <span class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-600">Game 5: Giải Cứu Chữ Khuyết</span>
+                        <span class="text-rose-500 text-sm">${'❤️'.repeat(g5Lives)}${'🖤'.repeat(6 - g5Lives)}</span>
+                        <button onclick="hintG5()" class="px-3 py-1 rounded-xl pv-soft"><i class="fa-solid fa-lightbulb text-amber-500 mr-1"></i>Mở 1 chữ</button>
+                    </div>
+
+                    <div class="p-5 rounded-3xl pv-soft space-y-2">
+                        <p class="font-display text-xl font-extrabold">${g5Word.meaning}</p>
+                        <p class="text-xs pv-sub italic">"${g5Word.exampleVi}"</p>
+                        <button onclick="speakEnglish('${g5Word.word}', 0.85)" class="px-3.5 py-1.5 rounded-full pv-card text-xs font-bold text-indigo-600">
+                            <i class="fa-solid fa-volume-high mr-1"></i> Nghe phát âm (${w.length} chữ cái)
+                        </button>
+                    </div>
+
+                    <div class="flex flex-wrap justify-center gap-1.5 sm:gap-2">
+                        ${w.split('').map(ch => `
+                            <div class="w-9 h-11 sm:w-11 sm:h-12 rounded-xl border-2 flex items-center justify-center font-display font-extrabold text-lg sm:text-xl uppercase ${g5Guessed.includes(ch) ? 'bg-emerald-500/15 border-emerald-500 text-emerald-700 dark:text-emerald-300' : 'pv-soft border-dashed'}">
+                                ${g5Guessed.includes(ch) ? ch : ''}
+                            </div>
+                        `).join('')}
+                    </div>
+
+                    <div class="flex flex-wrap justify-center gap-1.5">
+                        ${letters.map(l => {
+                            const used = g5Guessed.includes(l);
+                            const correct = used && w.includes(l);
+                            return `
+                                <button onclick="guessG5Letter('${l}')" ${used ? 'disabled' : ''} class="w-8 h-9 sm:w-9 sm:h-10 rounded-xl font-extrabold text-xs sm:text-sm uppercase slow-transition ${
+                                    correct ? 'bg-emerald-500 text-white' : used ? 'bg-rose-500/20 text-rose-500 opacity-45' : 'pv-card hover:bg-indigo-600 hover:text-white'
+                                }">${l}</button>
+                            `;
+                        }).join('')}
+                    </div>
+                </div>
+            `;
+        }
+
+        function guessG5Letter(letter) {
+            if (!g5Word || g5Guessed.includes(letter)) return;
+            g5Guessed.push(letter);
+            const w = g5Word.word.toLowerCase();
+
+            if (w.includes(letter)) {
+                playCuteChime();
+                const allSolved = w.split('').every(ch => g5Guessed.includes(ch));
+                renderGame5Board();
+                if (allSolved) {
+                    speakEnglish(g5Word.word, 1.0);
+                    triggerAnimeReward(`Chúc mừng bạn giải cứu thành công từ "${g5Word.word}"!`, 10, 'game', 'g5');
+                    gameTimer = setTimeout(initGame5_WordRescue, 1500);
+                }
+            } else {
+                playWrongSound();
+                g5Lives--;
+                renderGame5Board();
+                if (g5Lives <= 0) {
+                    showToast(`Hết lượt! Đáp án là "${g5Word.word}". Chuyển sang từ mới nhé!`);
+                    gameTimer = setTimeout(initGame5_WordRescue, 1600);
+                }
+            }
+        }
+
+        function hintG5() {
+            const w = g5Word.word.toLowerCase();
+            const unguessed = w.split('').find(ch => !g5Guessed.includes(ch));
+            if (unguessed) guessG5Letter(unguessed);
+        }
+
+        // Physical keyboard for Game 5
+        document.addEventListener('keydown', (e) => {
+            if (currentTab !== 'games' || activeGameMode !== 5) return;
+            if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+            if (/^[a-zA-Z]$/.test(e.key)) guessG5Letter(e.key.toLowerCase());
+        });
+
+        // ------------------------------------------------------
+        // GAME 6: BUBBLE POP MATCHER (5 PAIRS)
+        // ------------------------------------------------------
+        let g6SelEn = null;
+        let g6SelVi = null;
+        let g6Matched = 0;
+
+        function initGame6_BubblePop() {
+            stopAllActiveGames();
+            const pairs = getRandomWords(5);
+            const left = [...pairs].sort(() => Math.random() - 0.5);
+            const right = [...pairs].sort(() => Math.random() - 0.5);
+            g6SelEn = null;
+            g6SelVi = null;
+            g6Matched = 0;
+
+            document.getElementById('game-arena').innerHTML = `
+                <div class="max-w-2xl mx-auto w-full space-y-5">
+                    <div class="text-center">
+                        <span class="px-3 py-1 rounded-full bg-sky-500/15 text-sky-600 text-xs font-extrabold">Game 6: Bong Bóng Nối Cặp (5 Cặp)</span>
+                        <p class="text-xs pv-sub mt-1">Chạm 1 bong bóng tiếng Anh và 1 bong bóng nghĩa tiếng Việt tương ứng để làm nổ chúng!</p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 sm:gap-5">
+                        <div class="space-y-2.5">
+                            ${left.map(w => `
+                                <button onclick="pickG6En(this, '${w.id}')" class="g6-en w-full p-3.5 rounded-2xl pv-card hover:border-sky-500 text-sm font-extrabold slow-transition shadow-sm">${w.word}</button>
+                            `).join('')}
+                        </div>
+                        <div class="space-y-2.5">
+                            ${right.map(w => `
+                                <button onclick="pickG6Vi(this, '${w.id}')" class="g6-vi w-full p-3.5 rounded-2xl pv-soft hover:border-sky-500 text-xs sm:text-sm font-bold slow-transition shadow-sm">${w.meaning}</button>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function pickG6En(btn, id) {
+            if (btn.disabled) return;
+            const w = VOCABULARY.find(x => x.id === id);
+            if (w) speakEnglish(w.word, 1.0);
+            document.querySelectorAll('.g6-en').forEach(b => { if (!b.disabled) b.classList.remove('ring-2', 'ring-sky-500', 'bg-sky-500/15'); });
+            btn.classList.add('ring-2', 'ring-sky-500', 'bg-sky-500/15');
+            g6SelEn = { btn, id };
+            checkG6Match();
+        }
+
+        function pickG6Vi(btn, id) {
+            if (btn.disabled) return;
+            document.querySelectorAll('.g6-vi').forEach(b => { if (!b.disabled) b.classList.remove('ring-2', 'ring-sky-500', 'bg-sky-500/15'); });
+            btn.classList.add('ring-2', 'ring-sky-500', 'bg-sky-500/15');
+            g6SelVi = { btn, id };
+            checkG6Match();
+        }
+
+        function checkG6Match() {
+            if (!g6SelEn || !g6SelVi) return;
+            if (g6SelEn.id === g6SelVi.id) {
+                [g6SelEn.btn, g6SelVi.btn].forEach(b => {
+                    b.disabled = true;
+                    b.className = 'w-full p-3.5 rounded-2xl bg-emerald-500 text-white text-sm font-extrabold slow-transition scale-95 opacity-60';
+                });
+                g6Matched++;
+                g6SelEn = null; g6SelVi = null;
+                if (g6Matched === 5) {
+                    triggerAnimeReward('Chúc mừng bạn nổ sạch cả 5 cặp bong bóng luôn! Quá đỉnh!', 12, 'game', 'g6');
+                    gameTimer = setTimeout(initGame6_BubblePop, 1400);
+                } else {
+                    playCuteChime();
+                }
+            } else {
+                playWrongSound();
+                g6SelEn.btn.classList.remove('ring-2', 'ring-sky-500', 'bg-sky-500/15');
+                g6SelVi.btn.classList.remove('ring-2', 'ring-sky-500', 'bg-sky-500/15');
+                g6SelEn = null; g6SelVi = null;
+                showToast('Chưa khớp nhau rồi, chọn lại nhé!');
+            }
+        }
+
+        // ------------------------------------------------------
+        // GAME 7: SCRAMBLE LETTER TILES
+        // ------------------------------------------------------
+        let g7Target = null;
+        let g7Pool = [];
+        let g7Chosen = [];
+
+        function initGame7_ScrambleTiles() {
+            stopAllActiveGames();
+            g7Target = getRandomWords(1)[0];
+            const chars = g7Target.word.toLowerCase().split('');
+            const shuf = [...chars].sort(() => Math.random() - 0.5);
+            if (shuf.join('') === chars.join('')) shuf.reverse();
+            g7Pool = shuf.map((ch, idx) => ({ id: idx, ch, used: false }));
+            g7Chosen = [];
+            renderGame7Board();
+        }
+
+        function renderGame7Board() {
+            document.getElementById('game-arena').innerHTML = `
+                <div class="max-w-lg mx-auto w-full space-y-5 text-center">
+                    <span class="px-3 py-1 rounded-full bg-fuchsia-500/15 text-fuchsia-600 text-xs font-extrabold">Game 7: Xếp Thẻ Chữ Thần Tốc</span>
+                    <div class="p-5 rounded-3xl pv-soft space-y-3">
+                        <p class="font-display text-xl font-extrabold">${g7Target.meaning}</p>
+                        <div class="min-h-[56px] p-2 rounded-2xl pv-card border-2 border-fuchsia-400/50 flex flex-wrap justify-center gap-1.5 items-center">
+                            ${g7Chosen.length === 0 ? '<span class="text-xs pv-sub">Bấm các thẻ chữ bên dưới để xếp thành từ đúng...</span>' : ''}
+                            ${g7Chosen.map((t, pos) => `
+                                <button onclick="removeG7Tile(${pos})" class="w-9 h-10 rounded-xl bg-fuchsia-600 text-white font-display font-extrabold text-base uppercase shadow-sm">${t.ch}</button>
+                            `).join('')}
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap justify-center gap-2">
+                        ${g7Pool.map(t => `
+                            <button onclick="pickG7Tile(${t.id})" ${t.used ? 'disabled' : ''} class="w-10 h-11 rounded-xl font-display font-extrabold text-lg uppercase slow-transition ${t.used ? 'opacity-25 pv-soft' : 'pv-card hover:bg-fuchsia-600 hover:text-white shadow-sm'}">${t.ch}</button>
+                        `).join('')}
+                    </div>
+
+                    <div class="flex justify-center gap-4 text-xs font-bold">
+                        <button onclick="speakEnglish('${g7Target.word}', 0.85)" class="text-indigo-600"><i class="fa-solid fa-volume-high mr-1"></i>Nghe gợi ý</button>
+                        <button onclick="resetG7()" class="text-rose-500"><i class="fa-solid fa-rotate-left mr-1"></i>Xếp lại</button>
+                        <button onclick="initGame7_ScrambleTiles()" class="pv-sub"><i class="fa-solid fa-forward mr-1"></i>Đổi từ</button>
+                    </div>
+                </div>
+            `;
+        }
+
+        function pickG7Tile(id) {
+            const tile = g7Pool.find(t => t.id === id);
+            if (!tile || tile.used) return;
+            tile.used = true;
+            g7Chosen.push(tile);
+            renderGame7Board();
+
+            if (g7Chosen.length === g7Pool.length) {
+                if (g7Chosen.map(t => t.ch).join('') === g7Target.word.toLowerCase()) {
+                    speakEnglish(g7Target.word, 1.0);
+                    triggerAnimeReward('Chúc mừng bạn xếp từ chuẩn từng chữ cái luôn!', 10, 'game', 'g7');
+                    gameTimer = setTimeout(initGame7_ScrambleTiles, 1400);
+                } else {
+                    playWrongSound();
+                    showToast('Thứ tự chưa đúng! Chạm vào chữ phía trên để gỡ ra nhé.');
+                }
+            }
+        }
+
+        function removeG7Tile(pos) {
+            const rem = g7Chosen.splice(pos, 1)[0];
+            if (rem) { const o = g7Pool.find(t => t.id === rem.id); if (o) o.used = false; }
+            renderGame7Board();
+        }
+
+        function resetG7() {
+            g7Pool.forEach(t => t.used = false);
+            g7Chosen = [];
+            renderGame7Board();
+        }
+
+        // ------------------------------------------------------
+        // GAME 8: CONTEXT CLOZE (CHỌN HOẶC TỰ GÕ VÀO CÂU LỚP 9)
+        // ------------------------------------------------------
+        let g8Sub = 'choice';
+        let g8Target = null;
+        let g8Opts = [];
+        let g8Locked = false;
+
+        function initGame8_ContextCloze() {
+            stopAllActiveGames();
+            g8Locked = false;
+            const pool = getRandomWords(4);
+            g8Target = pool[0];
+            g8Opts = [...pool].sort(() => Math.random() - 0.5);
+            renderGame8Board();
+        }
+
+        function renderGame8Board() {
+            const blanked = g8Target.example.replace(new RegExp(g8Target.word, 'i'), '___________');
+            document.getElementById('game-arena').innerHTML = `
+                <div class="max-w-xl mx-auto w-full space-y-5 text-center">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="px-3 py-1 rounded-full bg-teal-500/15 text-teal-600 text-xs font-extrabold">Game 8: Điền Từ Vào Ngữ Cảnh</span>
+                        <div class="flex gap-1.5">
+                            <button onclick="g8Sub='choice'; renderGame8Board()" class="px-3 py-1 rounded-xl text-xs font-bold ${g8Sub==='choice' ? 'bg-teal-600 text-white' : 'pv-soft'}">Chọn 4 đáp án</button>
+                            <button onclick="g8Sub='type'; renderGame8Board()" class="px-3 py-1 rounded-xl text-xs font-bold ${g8Sub==='type' ? 'bg-teal-600 text-white' : 'pv-soft'}">Tự gõ từ</button>
+                        </div>
+                    </div>
+
+                    <div class="p-6 rounded-3xl pv-soft space-y-2.5">
+                        <p class="font-display text-lg sm:text-xl font-extrabold leading-relaxed">"${blanked}"</p>
+                        <p class="text-xs pv-sub italic">${g8Target.exampleVi}</p>
+                        <span class="inline-block px-3 py-1 rounded-full bg-teal-500/15 text-teal-600 text-xs font-bold">Gợi ý nghĩa: ${g8Target.meaning}</span>
+                    </div>
+
+                    ${g8Sub === 'choice' ? `
+                        <div class="grid grid-cols-2 gap-3">
+                            ${g8Opts.map(o => `
+                                <button onclick="answerG8Choice(this, '${o.id}')" class="p-4 rounded-2xl pv-card hover:border-teal-500 text-sm font-extrabold slow-transition">${o.word}</button>
+                            `).join('')}
+                        </div>
+                    ` : `
+                        <div class="flex flex-col sm:flex-row gap-2">
+                            <input type="text" id="g8-inp" autocomplete="off" spellcheck="false" placeholder="Gõ từ tiếng Anh điền vào chỗ trống..." class="pv-input flex-1 px-4 py-3 rounded-2xl text-center font-extrabold" onkeydown="if(event.key==='Enter') answerG8Type()">
+                            <button onclick="answerG8Type()" class="px-5 py-3 rounded-2xl bg-teal-600 text-white text-sm font-bold">Điền từ</button>
+                        </div>
+                    `}
+                </div>
+            `;
+        }
+
+        function answerG8Choice(btn, id) {
+            if (g8Locked) return;
+            if (id === g8Target.id) {
+                g8Locked = true;
+                btn.className = 'p-4 rounded-2xl bg-emerald-600 text-white text-sm font-extrabold';
+                speakEnglish(g8Target.example, 0.95);
+                triggerAnimeReward('Chúc mừng bạn! Chuẩn ngữ cảnh câu thi lớp 10 luôn!', 8, 'game', 'g8');
+                gameTimer = setTimeout(initGame8_ContextCloze, 1650);
+            } else {
+                playWrongSound();
+                btn.disabled = true;
+                btn.className = 'p-4 rounded-2xl bg-rose-500/20 text-rose-500 text-sm font-extrabold opacity-60';
+            }
+        }
+
+        function answerG8Type() {
+            if (g8Locked) return;
+            const inp = document.getElementById('g8-inp');
+            if (!inp) return;
+            if (inp.value.trim().toLowerCase() === g8Target.word.toLowerCase()) {
+                g8Locked = true;
+                speakEnglish(g8Target.example, 0.95);
+                triggerAnimeReward('Chúc mừng bạn! Tự gõ chuẩn không sai một chữ!', 10, 'game', 'g8');
+                gameTimer = setTimeout(initGame8_ContextCloze, 1650);
+            } else {
+                playWrongSound();
+                showToast(`Gợi ý: từ có ${g8Target.word.length} chữ cái, bắt đầu bằng "${g8Target.word[0]}".`);
+            }
+        }
+
+        // ------------------------------------------------------
+        // GAME 9: TRUE / FALSE LIGHTNING REFLEX (5 SECONDS!)
+        // ------------------------------------------------------
+        let g9Streak = 0;
+        let g9Best = 0;
+        let g9IsMatch = true;
+        let g9TimeLeft = 50; // 5.0 seconds in 0.1s ticks
+        let g9WordObj = null;
+
+        function initGame9_TrueFalse() {
+            stopAllActiveGames();
+            g9Streak = 0;
+            nextGame9Round();
+        }
+
+        function nextGame9Round() {
+            stopAllActiveGames();
+            const pair = getRandomWords(2);
+            g9WordObj = pair[0];
+            g9IsMatch = Math.random() < 0.5;
+            const shownMeaning = g9IsMatch ? pair[0].meaning : pair[1].meaning;
+            g9TimeLeft = 50;
+
+            document.getElementById('game-arena').innerHTML = `
+                <div class="max-w-lg mx-auto w-full space-y-5 text-center">
+                    <div class="flex items-center justify-between text-xs font-extrabold">
+                        <span class="px-3 py-1 rounded-full bg-orange-500/15 text-orange-600">Game 9: Phản Xạ Đúng / Sai (5s)</span>
+                        <span class="text-indigo-600">Chuỗi: ${g9Streak} 🔥 (Kỷ lục: ${g9Best})</span>
+                    </div>
+
+                    <div class="w-full h-3 rounded-full bg-slate-200/80 overflow-hidden">
+                        <div id="g9-bar" class="h-full bg-gradient-to-r from-emerald-500 via-amber-500 to-rose-500 transition-all duration-100" style="width:100%"></div>
+                    </div>
+
+                    <div class="p-7 rounded-3xl pv-soft space-y-3">
+                        <h3 class="font-display text-3xl sm:text-4xl font-extrabold">${g9WordObj.word}</h3>
+                        <p class="text-xs pv-sub">${g9WordObj.phonetic}</p>
+                        <div class="py-2 text-2xl">⬇️</div>
+                        <p class="font-display text-xl sm:text-2xl font-extrabold text-indigo-600">${shownMeaning}</p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <button onclick="answerGame9(true)" class="py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-base shadow-lg slow-transition">
+                            <i class="fa-solid fa-check mr-1.5"></i> ĐÚNG
+                        </button>
+                        <button onclick="answerGame9(false)" class="py-4 rounded-2xl bg-rose-500 hover:bg-rose-600 text-white font-extrabold text-base shadow-lg slow-transition">
+                            <i class="fa-solid fa-xmark mr-1.5"></i> SAI
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            speakEnglish(g9WordObj.word, 1.05);
+            gameInterval = setInterval(() => {
+                g9TimeLeft--;
+                const bar = document.getElementById('g9-bar');
+                if (bar) bar.style.width = `${(g9TimeLeft / 50) * 100}%`;
+                if (g9TimeLeft <= 0) {
+                    stopAllActiveGames();
+                    playWrongSound();
+                    showToast(`Hết 5 giây! "${g9WordObj.word}" có nghĩa là: ${g9WordObj.meaning}`);
+                    g9Streak = 0;
+                    gameTimer = setTimeout(nextGame9Round, 1100);
+                }
+            }, 100);
+        }
+
+        function answerGame9(userSaysTrue) {
+            stopAllActiveGames();
+            if (userSaysTrue === g9IsMatch) {
+                g9Streak++;
+                if (g9Streak > g9Best) g9Best = g9Streak;
+                triggerAnimeReward(g9Streak >= 3 ? `Chúc mừng bạn phản xạ thần tốc ${g9Streak} câu liên tiếp!` : 'Phản xạ cực nhanh!', 5, 'game', 'g9');
+                gameTimer = setTimeout(nextGame9Round, 550);
+            } else {
+                playWrongSound();
+                showToast(`Sai mất rồi! "${g9WordObj.word}" nghĩa là: ${g9WordObj.meaning}`);
+                g9Streak = 0;
+                gameTimer = setTimeout(nextGame9Round, 1100);
+            }
+        }
+
+        // ======================================================
+        // 10. TENSES MODULE (GRADE 6 - 9)
+        // ======================================================
+        let selectedTenseId = TENSES_DATA[0].id;
+
+        function renderTensesModule() {
+            const pills = document.getElementById('tense-pills');
+            const detail = document.getElementById('tense-detail-box');
+            if (!pills || !detail) return;
+
+            pills.innerHTML = TENSES_DATA.map(t => {
+                const active = t.id === selectedTenseId;
+                const done = state.practicedTenses.includes(t.id);
+                return `
+                    <button onclick="selectedTenseId='${t.id}'; renderTensesModule()" class="px-3.5 py-2 rounded-xl text-xs font-bold slow-transition flex items-center gap-1.5 ${active ? 'pv-accent-btn shadow-md' : 'pv-soft hover:border-indigo-400'}">
+                        <span>${t.name}</span>
+                        ${done ? '<i class="fa-solid fa-circle-check text-emerald-400"></i>' : ''}
+                    </button>
+                `;
+            }).join('');
+
+            const t = TENSES_DATA.find(x => x.id === selectedTenseId) || TENSES_DATA[0];
+            detail.innerHTML = `
+                <div class="lg:col-span-7 rounded-3xl pv-card p-6 sm:p-8 shadow-sm space-y-5">
+                    <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-200/40">
+                        <h3 class="font-display text-xl sm:text-2xl font-extrabold">${t.fullName}</h3>
+                        <span class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-600 text-xs font-extrabold">${t.grade}</span>
+                    </div>
+
+                    <div class="space-y-2.5">
+                        <div class="p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/30">
+                            <span class="text-xs font-extrabold text-emerald-600">(+) Khẳng định:</span>
+                            <p class="text-sm sm:text-base font-extrabold mt-0.5">${t.positive}</p>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-rose-500/10 border border-rose-500/30">
+                            <span class="text-xs font-extrabold text-rose-600">(-) Phủ định:</span>
+                            <p class="text-sm sm:text-base font-extrabold mt-0.5">${t.negative}</p>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-indigo-500/10 border border-indigo-500/30">
+                            <span class="text-xs font-extrabold text-indigo-600">(?) Nghi vấn:</span>
+                            <p class="text-sm sm:text-base font-extrabold mt-0.5">${t.question}</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div>
+                            <h4 class="text-xs font-extrabold uppercase pv-sub">Cách dùng:</h4>
+                            <p class="text-sm mt-1 leading-relaxed font-medium">${t.usage}</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-extrabold uppercase pv-sub mb-1.5">Dấu hiệu nhận biết:</h4>
+                            <div class="flex flex-wrap gap-1.5">
+                                ${t.signals.map(s => `<span class="px-2.5 py-1 rounded-lg pv-soft text-xs font-bold">${s}</span>`).join('')}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl pv-soft flex items-center justify-between gap-3">
+                        <div>
+                            <p class="text-sm font-bold italic">"${t.exampleEn}"</p>
+                            <p class="text-xs pv-sub mt-0.5">${t.exampleVi}</p>
+                        </div>
+                        <button onclick="speakTenseExampleById('${t.id}')" class="w-10 h-10 rounded-full pv-accent-btn shrink-0 flex items-center justify-center shadow-sm">
+                            <i class="fa-solid fa-volume-high"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 rounded-3xl pv-card p-6 sm:p-7 shadow-sm space-y-4">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-500/15 text-indigo-600 text-xs font-extrabold">
+                        <i class="fa-solid fa-pen-to-square"></i> Bài tập áp dụng ngay
+                    </span>
+                    <p class="text-base font-extrabold leading-relaxed">${t.quiz.sentence}</p>
+                    <div class="space-y-2.5">
+                        ${t.quiz.options.map((opt, idx) => `
+                            <button onclick="checkTenseQuiz('${t.id}', ${idx})" class="tense-opt-btn w-full text-left px-4 py-3 rounded-2xl pv-soft hover:border-indigo-500 text-sm font-bold flex items-center gap-3 slow-transition">
+                                <span class="w-6 h-6 rounded-lg pv-card text-xs font-extrabold flex items-center justify-center">${['A','B','C','D'][idx]}</span>
+                                <span>${opt}</span>
+                            </button>
+                        `).join('')}
+                    </div>
+                    <div id="tense-quiz-fb" class="hidden p-4 rounded-2xl text-xs leading-relaxed font-medium"></div>
+                </div>
+            `;
+        }
+
+        function speakTenseExampleById(id) {
+            const t = TENSES_DATA.find(x => x.id === id);
+            if (t) speakEnglish(t.exampleEn, 0.95);
+        }
+
+        function checkTenseQuiz(tenseId, chosen) {
+            const t = TENSES_DATA.find(x => x.id === tenseId);
+            if (!t) return;
+            const fb = document.getElementById('tense-quiz-fb');
+            const btns = document.querySelectorAll('.tense-opt-btn');
+            if (fb) fb.classList.remove('hidden');
+
+            btns.forEach((b, idx) => {
+                b.disabled = true;
+                if (idx === t.quiz.answer) b.className = 'tense-opt-btn w-full text-left px-4 py-3 rounded-2xl bg-emerald-600 text-white text-sm font-bold flex items-center gap-3';
+                else if (idx === chosen) b.className = 'tense-opt-btn w-full text-left px-4 py-3 rounded-2xl bg-rose-500 text-white text-sm font-bold flex items-center gap-3';
+            });
+
+            if (chosen === t.quiz.answer) {
+                if (!state.practicedTenses.includes(t.id)) state.practicedTenses.push(t.id);
+                if (fb) {
+                    fb.className = 'p-4 rounded-2xl bg-emerald-500/15 border border-emerald-400 text-emerald-700 dark:text-emerald-300 text-xs font-semibold';
+                    fb.innerHTML = `<strong>Chính xác!</strong> ${t.quiz.explain}`;
+                }
+                triggerAnimeReward('Chúc mừng bạn đã nắm chắc thì ngữ pháp này rồi đó!', 10, 'tense');
+            } else {
+                playWrongSound();
+                if (fb) {
+                    fb.className = 'p-4 rounded-2xl bg-rose-500/15 border border-rose-400 text-rose-600 text-xs font-semibold';
+                    fb.innerHTML = `<strong>Chưa đúng!</strong> ${t.quiz.explain}`;
+                }
+            }
+        }
+
+        // ======================================================
+        // 11. MOCK EXAM MODULE (ĐỀ THI TRẮC NGHIỆM TỔNG HỢP 10 CÂU)
+        // ======================================================
+        let examQuestions = [];
+        let examIndex = 0;
+        let examAnswers = [];
+        let examActive = false;
+
+        function renderExamStartOrActive() {
+            if (!examActive) {
+                document.getElementById('exam-container').innerHTML = `
+                    <div class="max-w-xl mx-auto text-center space-y-5 py-4">
+                        <div class="w-16 h-16 mx-auto rounded-3xl bg-gradient-to-br from-indigo-600 to-rose-500 text-white flex items-center justify-center text-3xl shadow-lg">
+                            <i class="fa-solid fa-file-pen"></i>
+                        </div>
+                        <h2 class="font-display text-2xl sm:text-3xl font-extrabold">Đề Thi Trắc Nghiệm Tổng Hợp Lớp 9</h2>
+                        <p class="text-sm pv-sub leading-relaxed">
+                            Gồm <strong>10 câu hỏi ngẫu nhiên</strong> kết hợp Từ vựng trọng tâm (Anh–Việt, Ngữ cảnh) và Chia động từ Các Thì (Lớp 6–9). Chấm điểm thang 10 ngay lập tức kèm lời giải chi tiết!
+                        </p>
+                        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl pv-soft text-xs font-bold">
+                            <i class="fa-solid fa-trophy text-amber-500"></i> Kỷ lục điểm cao nhất của bạn: <span class="text-indigo-600 text-base">${state.bestExamScore || 0} / 10</span>
+                        </div>
+                        <div>
+                            <button onclick="startMockExam()" class="px-7 py-3.5 rounded-2xl pv-accent-btn font-extrabold text-sm shadow-lg slow-transition">
+                                <i class="fa-solid fa-play mr-1.5"></i> Bắt Đầu Làm Đề 10 Câu
+                            </button>
+                        </div>
+                    </div>
+                `;
+            } else {
+                renderExamQuestion();
+            }
+        }
+
+        function startMockExam() {
+            examQuestions = [];
+            examIndex = 0;
+            examAnswers = [];
+            examActive = true;
+
+            // 4 Vocab Meaning Questions + 3 Context Cloze + 3 Tenses Questions = 10 Questions
+            const pickedWords = getRandomWords(7);
+            for (let i = 0; i < 4; i++) {
+                const target = pickedWords[i];
+                const dists = VOCABULARY.filter(w => w.id !== target.id).sort(() => Math.random() - 0.5).slice(0, 3);
+                const opts = [target, ...dists].sort(() => Math.random() - 0.5);
+                examQuestions.push({
+                    tag: 'Từ vựng',
+                    prompt: `Nghĩa chính xác của từ "${target.word}" ${target.phonetic} là gì?`,
+                    options: opts.map(o => o.meaning),
+                    answer: opts.findIndex(o => o.id === target.id),
+                    explain: `"${target.word}" có nghĩa là "${target.meaning}". Ví dụ: ${target.example}`
+                });
+            }
+            for (let i = 4; i < 7; i++) {
+                const target = pickedWords[i];
+                const dists = VOCABULARY.filter(w => w.id !== target.id).sort(() => Math.random() - 0.5).slice(0, 3);
+                const opts = [target, ...dists].sort(() => Math.random() - 0.5);
+                examQuestions.push({
+                    tag: 'Điền từ ngữ cảnh',
+                    prompt: `Chọn từ phù hợp điền vào chỗ trống: "${target.example.replace(new RegExp(target.word, 'i'), '________')}"`,
+                    options: opts.map(o => o.word),
+                    answer: opts.findIndex(o => o.id === target.id),
+                    explain: `Đáp án là "${target.word}" (${target.meaning}). Nghĩa câu: ${target.exampleVi}`
+                });
+            }
+            const pickedTenses = [...TENSES_DATA].sort(() => Math.random() - 0.5).slice(0, 3);
+            pickedTenses.forEach(t => {
+                examQuestions.push({
+                    tag: `Ngữ pháp (${t.grade})`,
+                    prompt: t.quiz.sentence,
+                    options: t.quiz.options,
+                    answer: t.quiz.answer,
+                    explain: t.quiz.explain
+                });
+            });
+
+            renderExamQuestion();
+        }
+
+        function renderExamQuestion() {
+            const q = examQuestions[examIndex];
+            document.getElementById('exam-container').innerHTML = `
+                <div class="max-w-2xl mx-auto space-y-6">
+                    <div class="flex items-center justify-between text-xs font-extrabold">
+                        <span class="px-3 py-1 rounded-full bg-indigo-500/15 text-indigo-600">${q.tag}</span>
+                        <span>Câu ${examIndex + 1} / ${examQuestions.length}</span>
+                    </div>
+
+                    <div class="w-full h-2.5 rounded-full bg-slate-200/80 overflow-hidden">
+                        <div class="h-full bg-indigo-600 slow-transition" style="width:${((examIndex + 1) / examQuestions.length) * 100}%"></div>
+                    </div>
+
+                    <div class="p-6 rounded-3xl pv-soft">
+                        <h3 class="font-display text-lg sm:text-xl font-extrabold leading-relaxed">${q.prompt}</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        ${q.options.map((opt, idx) => `
+                            <button onclick="submitExamAnswer(${idx})" class="p-4 rounded-2xl pv-card hover:border-indigo-500 text-left text-sm font-bold flex items-center gap-3 slow-transition">
+                                <span class="w-7 h-7 rounded-lg pv-soft text-xs font-extrabold flex items-center justify-center shrink-0">${['A','B','C','D'][idx]}</span>
+                                <span>${opt}</span>
+                            </button>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+        }
+
+        function submitExamAnswer(chosenIdx) {
+            examAnswers.push(chosenIdx);
+            if (chosenIdx === examQuestions[examIndex].answer) {
+                playCuteChime();
+            } else {
+                playWrongSound();
+            }
+            examIndex++;
+            if (examIndex >= examQuestions.length) {
+                finishMockExam();
+            } else {
+                renderExamQuestion();
+            }
+        }
+
+        function finishMockExam() {
+            examActive = false;
+            let score = 0;
+            examQuestions.forEach((q, idx) => { if (examAnswers[idx] === q.answer) score++; });
+
+            if (score > (state.bestExamScore || 0)) state.bestExamScore = score;
+            const xpEarned = score * 5;
+            if (score >= 6) {
+                triggerAnimeReward(`Chúc mừng bạn đạt ${score}/10 điểm bài thi tổng hợp!`, xpEarned, 'general');
+            } else {
+                recordActivity(Math.max(5, xpEarned), 'general');
+                showToast(`Bạn đạt ${score}/10 điểm. Xem lời giải bên dưới để rút kinh nghiệm nhé!`);
+            }
+
+            document.getElementById('exam-container').innerHTML = `
+                <div class="max-w-3xl mx-auto space-y-6">
+                    <div class="text-center p-6 rounded-3xl pv-soft space-y-3">
+                        <p class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">Kết Quả Bài Thi Tổng Hợp</p>
+                        <p class="font-display text-5xl font-extrabold ${score >= 8 ? 'text-emerald-600' : score >= 5 ? 'text-amber-600' : 'text-rose-500'}">${score} / 10</p>
+                        <p class="text-sm pv-sub">${score >= 8 ? 'Chúc mừng bạn! Mức điểm rất an toàn cho kỳ thi vào lớp 10!' : score >= 5 ? 'Khá ổn rồi! Ôn thêm các câu sai để bứt phá 8+ nhé!' : 'Đừng nản! Hãy luyện thêm 9 Game Từ Vựng và làm lại đề nha!'}</p>
+                        <button onclick="startMockExam()" class="px-6 py-3 rounded-2xl pv-accent-btn font-bold text-sm shadow-md">Làm Đề Mới Khác</button>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h3 class="font-display font-extrabold text-base">Chi tiết đáp án &amp; giải thích:</h3>
+                        ${examQuestions.map((q, idx) => {
+                            const ok = examAnswers[idx] === q.answer;
+                            return `
+                                <div class="p-4 rounded-2xl border ${ok ? 'bg-emerald-500/10 border-emerald-400/50' : 'bg-rose-500/10 border-rose-400/50'} space-y-1">
+                                    <p class="text-xs font-extrabold ${ok ? 'text-emerald-600' : 'text-rose-600'}">Câu ${idx + 1} (${q.tag}) — ${ok ? 'Đúng ✅' : 'Sai ❌'}</p>
+                                    <p class="text-sm font-bold">${q.prompt}</p>
+                                    <p class="text-xs">Bạn chọn: <strong>${q.options[examAnswers[idx]]}</strong> | Đáp án đúng: <strong class="text-emerald-600">${q.options[q.answer]}</strong></p>
+                                    <p class="text-xs pv-sub">${q.explain}</p>
+                                </div>
+                            `;
+                        }).join('')}
+                    </div>
+                </div>
+            `;
+        }
+
+        // ======================================================
+        // 12. SAFE INITIALIZATION
+        // ======================================================
+        function initPhongVuEnglish() {
+            loadState();
+            setTheme(state.theme || 'sunrise');
+            checkDailyStreak();
+            updateAnimeToggleUI();
+            refreshVoices();
+            switchTab('dashboard');
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initPhongVuEnglish);
+        } else {
+            initPhongVuEnglish();
+        }
+    </script>
+</body>
+</html>
